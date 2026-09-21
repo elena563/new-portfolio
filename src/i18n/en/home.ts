@@ -60,13 +60,12 @@ export default {
   'reviews.title': 'What they say about me',
 
   'contact.title': 'Get in touch',
-  'contact.text': `<p>Unlock the doors to digital possibilities. Take the first step by connecting 
-                                with me on Calendly or via email to book a free consultation and discuss how we can bring your vision to life and 
-                                leverage data for your success. Your digital journey starts here!</p>`,
-  'contact.form.name': '',
-  'contact.form.email': '',
-  'contact.form.message': '',
-  'contact.form.submit': '',
+  'contact.text': `<p>If you're looking for someone to work on a project, to collaborate, or just to have a chat, get in touch: I'd be happy to hear from you.</p>`,
+  'contact.or': 'or',
+  'contact.form.name': 'Name',
+  'contact.form.email': 'Email',
+  'contact.form.message': 'Message',
+  'contact.form.submit': 'Send message',
   'contact.cta1': 'Send me an email',
   'contact.cta2': 'Book a Free Meeting',
 

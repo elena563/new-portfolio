@@ -114,8 +114,9 @@
   }
   #menu {
     display: flex;
-    gap: 48px;
     flex-direction: column;
+    align-items: flex-end;
+    gap: 48px;
   }
   #menucont {
     border-top: solid #c4a6ed 4px;
@@ -212,6 +213,10 @@
   }
   .hero .btncont {
     align-items: flex-start;
+  }
+  #contact-form button {
+    width: 100%;
+    min-width: 0;
   }
   .grid-container {
     grid-template-columns: repeat(1, 1fr);

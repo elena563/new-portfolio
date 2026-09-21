@@ -61,13 +61,12 @@ export default {
   'reviews.title': 'Dicono di me',
 
   'contact.title': 'Mettiamoci in contatto',
-  'contact.text': `<p>Apri le porte alle possibilità digitali. Fai il primo passo rivolgendoti a me
-							su Calendly o via email per prenotare una consulenza gratuita e progettare come possiamo dare vita alla tua visione e
-							sfruttare i dati per il tuo successo. La tua avventura digitale inizia qui!</p>`,
-  'contact.form.name': '',
-  'contact.form.email': '',
-  'contact.form.message': '',
-  'contact.form.submit': '',
+  'contact.text': `<p>Se stai cercando qualcuno per un progetto, per collaborare o anche solo per fare due chiacchiere, contattami: sarò felice di risponderti.</p>`,
+  'contact.or': 'o',
+  'contact.form.name': 'Nome',
+  'contact.form.email': 'Email',
+  'contact.form.message': 'Messaggio',
+  'contact.form.submit': 'Invia messaggio',
   'contact.cta1': 'Scrivimi una mail',
   'contact.cta2': 'Prenota una chiamata gratuita',
 

@@ -1,0 +1,113 @@
+---
+const { t } = Astro.props;
+---
+
+<form id="contact-form" aria-label={t('contact.title')}>
+  <div class="field">
+    <label for="name">{t('contact.form.name')}</label>
+    <input
+      id="name"
+      name="name"
+      type="text"
+      placeholder="Mario Rossi"
+      autocomplete="name"
+      required
+    />
+  </div>
+
+  <div class="field">
+    <label for="email">{t('contact.form.email')}</label>
+    <input
+      id="email"
+      name="email"
+      type="email"
+      placeholder="mario.rossi@email.com"
+      autocomplete="email"
+      required
+    />
+  </div>
+
+  <div class="field">
+    <label for="message">{t('contact.form.message')}</label>
+    <textarea
+      id="message"
+      name="message"
+      rows="5"
+      spellcheck="true"
+      required
+    ></textarea>
+  </div>
+
+  <div
+    class="cf-turnstile"
+    data-sitekey="LA_TUA_SITE_KEY"
+    data-theme="auto"
+    tabindex="-1"
+  ></div>
+
+  <button class="btn violet" type="submit">{t('contact.form.submit')}</button>
+  <p id="form-status" role="status" aria-live="polite"></p>
+</form>
+
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+
+<script>
+  const form = document.getElementById('contact-form') as HTMLFormElement | null;
+  const status = document.getElementById('form-status') as HTMLParagraphElement | null;
+  const submit = form?.querySelector(
+    'button[type="submit"]'
+  ) as HTMLButtonElement | null;
+  const turnstileEl = document.querySelector(
+    '#contact-form .cf-turnstile'
+  ) as HTMLElement | null;
+
+  form?.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    if (submit?.disabled) return;
+    if (status) status.textContent = '';
+
+    const data = new FormData(form);
+    const token = data.get('cf-turnstile-response');
+
+    if (!token) {
+      if (status)
+        status.textContent =
+          'Completa la verifica anti-bot prima di inviare.';
+      turnstileEl?.focus();
+      return;
+    }
+
+    if (submit) {
+      submit.disabled = true;
+      submit.setAttribute('aria-busy', 'true');
+    }
+
+    try {
+      const res = await fetch('/api/contact', {
+        method: 'POST',
+        body: JSON.stringify(Object.fromEntries(data)),
+        headers: { 'Content-Type': 'application/json' },
+      });
+      if (status)
+        status.textContent = res.ok ? 'Messaggio inviato!' : 'Errore, riprova.';
+      if (res.ok) {
+        form.reset();
+        const turnstile = window as typeof window & {
+          turnstile?: { reset: () => void };
+        };
+        try {
+          turnstile.turnstile?.reset();
+        } catch (err) {
+          console.warn('Captcha reset non riuscito', err);
+        }
+      }
+    } catch {
+      if (status) status.textContent = 'Errore, riprova.';
+    } finally {
+      if (submit) {
+        submit.disabled = false;
+        submit.removeAttribute('aria-busy');
+      }
+    }
+  });
+</script>

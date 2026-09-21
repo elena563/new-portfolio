@@ -9,7 +9,7 @@ Website sections:
 - Products: service description cards 
 - Projects: some of my web development projects and works
 - footer with contacts social media icons
-
+- Contact form: a form to send me a message directly from the website (Astro + Netlify Functions + Cloudflare Turnstile)
 - Portfolio page: all the collection of my projects and works
   
   
@@ -17,7 +17,9 @@ Built with:
   
 ![Astro](https://img.shields.io/badge/Astro-bc52ee?style=flat&logo=astro&logoColor=white) 
 ![CSS](https://img.shields.io/badge/CSS3-663399?style=flat&logo=css&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-%23007ACC.svg?style=flat&logo=typescript&logoColor=white)
+![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=flat&logo=netlify&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat&logo=cloudflare&logoColor=white)
 
 ## User Interface Preview
 

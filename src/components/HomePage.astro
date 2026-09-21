@@ -4,6 +4,7 @@ import Header from './Header.astro';
 import Layout from '../layouts/Layout.astro';
 import Footer from './Footer.astro';
 import ProjectCardLarge from './ProjectCardLarge.astro';
+import ContactForm from './ContactForm.astro';
 import { projects as projectsData } from '../data/projects';
 import { languages, makeT } from '../i18n/ui';
 import BuildProductIcon from '../assets/immagini/build-product.svg';
@@ -324,19 +325,14 @@ const reviews = [
       <div class="getintouch">
         <h2 class="textcenter" set:html={t('contact.title')} />
         <p set:html={t('contact.text')} />
+        <ContactForm t={t} />
+        <p set:html={t('contact.or')} />
         <div class="btncont">
-          <a
-            href="mailto:info.elenazen@gmail.com"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="btn2"
-            set:html={t('contact.cta1')}
-          />
           <a
             href="https://calendly.com/info-elenazen/30min"
             target="_blank"
             rel="noopener noreferrer"
-            class="btn violet"
+            class="btn2"
             set:html={t('contact.cta2')}
           />
         </div>
