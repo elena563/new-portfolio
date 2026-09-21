@@ -160,10 +160,8 @@ function sortSelectedProjects(category: string) {
       visible.sort((a, b) => {
         const aRaw = a.getAttribute(`data-order-${category}`);
         const bRaw = b.getAttribute(`data-order-${category}`);
-        const av =
-          aRaw === null ? Number.MAX_SAFE_INTEGER : Number(aRaw);
-        const bv =
-          bRaw === null ? Number.MAX_SAFE_INTEGER : Number(bRaw);
+        const av = aRaw === null ? Number.MAX_SAFE_INTEGER : Number(aRaw);
+        const bv = bRaw === null ? Number.MAX_SAFE_INTEGER : Number(bRaw);
         const an = Number.isFinite(av) ? av : Number.MAX_SAFE_INTEGER;
         const bn = Number.isFinite(bv) ? bv : Number.MAX_SAFE_INTEGER;
         return an - bn;

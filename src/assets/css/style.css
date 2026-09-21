@@ -35,7 +35,7 @@
   --accent-violet-dark: #301091;
   --accent-orange: #f97779;
   --accent-orange-dark: #f75254;
-  --primary-original:#c4a6ed;
+  --primary-original: #c4a6ed;
   --primary-color: #d3bff1;
   --secondary-color: #5a4180;
   --secondary-dark: #664992;
@@ -276,7 +276,9 @@ input {
   color: var(--fg-color);
   font-family: var(--font-base);
   font-size: var(--size-normal);
-  transition: border-color 200ms ease, box-shadow 200ms ease;
+  transition:
+    border-color 200ms ease,
+    box-shadow 200ms ease;
 }
 #contact-form input::placeholder,
 #contact-form textarea::placeholder {
@@ -595,7 +597,9 @@ a.disabled:active {
   z-index: 0;
   border-radius: inherit;
   background-color: var(--primary-color);
-  transition: left 0.3s ease, width 0.3s ease;
+  transition:
+    left 0.3s ease,
+    width 0.3s ease;
 }
 .tabs::-webkit-scrollbar {
   display: none;
@@ -926,7 +930,7 @@ nav {
 .badge.javascript,
 .badge.js {
   color: #735600;
-  background-color: #FFFDE7;
+  background-color: #fffde7;
   border-color: #735600;
 }
 .badge.typescript,
