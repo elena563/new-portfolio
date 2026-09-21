@@ -18,8 +18,10 @@ Built with:
 ![Astro](https://img.shields.io/badge/Astro-bc52ee?style=flat&logo=astro&logoColor=white) 
 ![CSS](https://img.shields.io/badge/CSS3-663399?style=flat&logo=css&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-%23007ACC.svg?style=flat&logo=typescript&logoColor=white)
+[![Zod](https://img.shields.io/badge/Zod-408AFF?style=flat&logo=zod&logoColor=white)](https://zod.dev)
 ![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=flat&logo=netlify&logoColor=white)
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat&logo=cloudflare&logoColor=white)
+![Resend](https://img.shields.io/badge/Resend-000000?style=flat&logo=resend&logoColor=white)
 
 ## User Interface Preview
 

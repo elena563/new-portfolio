@@ -67,6 +67,15 @@ export default {
   'contact.form.email': 'Email',
   'contact.form.message': 'Messaggio',
   'contact.form.submit': 'Invia messaggio',
+  'contact.status.success': 'Messaggio inviato!',
+  'contact.status.error': 'Errore, riprova.',
+  'contact.status.captcha': 'Completa la verifica anti-bot prima di inviare.',
+  'contact.status.rateLimited': 'Troppi tentativi, riprova tra un minuto.',
+  'contact.status.captchaFailed': 'Verifica captcha fallita, riprova.',
+  'contact.status.emailFailed': "Errore nell'invio dell'email, riprova.",
+  'contact.status.invalidData': 'Dati non validi, controlla i campi.',
+  'contact.status.minLength':
+    'Il messaggio deve contenere almeno 10 caratteri.',
   'contact.cta1': 'Scrivimi una mail',
   'contact.cta2': 'Prenota una chiamata gratuita',
 

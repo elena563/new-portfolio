@@ -1,8 +1,23 @@
 ---
 const { t } = Astro.props;
+
+const messages = {
+  success: t('contact.status.success'),
+  error: t('contact.status.error'),
+  captcha: t('contact.status.captcha'),
+  rateLimited: t('contact.status.rateLimited'),
+  captchaFailed: t('contact.status.captchaFailed'),
+  emailFailed: t('contact.status.emailFailed'),
+  invalidData: t('contact.status.invalidData'),
+  minLength: t('contact.status.minLength'),
+};
 ---
 
-<form id="contact-form" aria-label={t('contact.title')}>
+<form
+  id="contact-form"
+  aria-label={t('contact.title')}
+  data-messages={JSON.stringify(messages)}
+>
   <div class="field">
     <label for="name">{t('contact.form.name')}</label>
     <input
@@ -29,37 +44,41 @@ const { t } = Astro.props;
 
   <div class="field">
     <label for="message">{t('contact.form.message')}</label>
-    <textarea
-      id="message"
-      name="message"
-      rows="5"
-      spellcheck="true"
-      required
+    <textarea id="message" name="message" rows="5" spellcheck="true" required
     ></textarea>
   </div>
 
   <div
     class="cf-turnstile"
-    data-sitekey="LA_TUA_SITE_KEY"
+    data-sitekey="0x4AAAAAAE-jtFogE4wgFePH"
     data-theme="auto"
     tabindex="-1"
-  ></div>
+  >
+  </div>
 
   <button class="btn violet" type="submit">{t('contact.form.submit')}</button>
   <p id="form-status" role="status" aria-live="polite"></p>
 </form>
 
-<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer
+></script>
 
 <script>
-  const form = document.getElementById('contact-form') as HTMLFormElement | null;
-  const status = document.getElementById('form-status') as HTMLParagraphElement | null;
+  const form = document.getElementById(
+    'contact-form'
+  ) as HTMLFormElement | null;
+  const status = document.getElementById(
+    'form-status'
+  ) as HTMLParagraphElement | null;
   const submit = form?.querySelector(
     'button[type="submit"]'
   ) as HTMLButtonElement | null;
   const turnstileEl = document.querySelector(
     '#contact-form .cf-turnstile'
   ) as HTMLElement | null;
+  const messages = JSON.parse(
+    form?.getAttribute('data-messages') ?? '{}'
+  ) as Record<string, string>;
 
   form?.addEventListener('submit', async (e) => {
     e.preventDefault();
@@ -67,12 +86,18 @@ const { t } = Astro.props;
     if (status) status.textContent = '';
 
     const data = new FormData(form);
+
+    const rawMessage = data.get('message');
+    if (typeof rawMessage === 'string' && rawMessage.trim().length < 10) {
+      if (status) status.textContent = messages.minLength;
+      form?.querySelector<HTMLTextAreaElement>('#message')?.focus();
+      return;
+    }
+
     const token = data.get('cf-turnstile-response');
 
     if (!token) {
-      if (status)
-        status.textContent =
-          'Completa la verifica anti-bot prima di inviare.';
+      if (status) status.textContent = messages.captcha;
       turnstileEl?.focus();
       return;
     }
@@ -88,8 +113,10 @@ const { t } = Astro.props;
         body: JSON.stringify(Object.fromEntries(data)),
         headers: { 'Content-Type': 'application/json' },
       });
-      if (status)
-        status.textContent = res.ok ? 'Messaggio inviato!' : 'Errore, riprova.';
+      const body = (await res.json().catch(() => null)) as {
+        error?: string;
+      } | null;
+
       if (res.ok) {
         form.reset();
         const turnstile = window as typeof window & {
@@ -100,9 +127,20 @@ const { t } = Astro.props;
         } catch (err) {
           console.warn('Captcha reset non riuscito', err);
         }
+        if (status) status.textContent = messages.success;
+      } else {
+        const statusMap = {
+          RATE_LIMITED: messages.rateLimited,
+          CAPTCHA_FAILED: messages.captchaFailed,
+          EMAIL_FAILED: messages.emailFailed,
+          INVALID_DATA: messages.invalidData,
+        } as const;
+        const code = body?.error as keyof typeof statusMap | undefined;
+        if (status)
+          status.textContent = (code && statusMap[code]) ?? messages.error;
       }
     } catch {
-      if (status) status.textContent = 'Errore, riprova.';
+      if (status) status.textContent = messages.error;
     } finally {
       if (submit) {
         submit.disabled = false;

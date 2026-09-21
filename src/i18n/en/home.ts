@@ -66,6 +66,17 @@ export default {
   'contact.form.email': 'Email',
   'contact.form.message': 'Message',
   'contact.form.submit': 'Send message',
+  'contact.status.success': 'Message sent!',
+  'contact.status.error': 'Error, please try again.',
+  'contact.status.captcha':
+    'Please complete the anti-bot check before sending.',
+  'contact.status.rateLimited': 'Too many attempts, try again in a minute.',
+  'contact.status.captchaFailed':
+    'Captcha verification failed, please try again.',
+  'contact.status.emailFailed': 'Error sending the email, please try again.',
+  'contact.status.invalidData': 'Invalid data, please check the fields.',
+  'contact.status.minLength':
+    'The message must be at least 10 characters long.',
   'contact.cta1': 'Send me an email',
   'contact.cta2': 'Book a Free Meeting',
 
