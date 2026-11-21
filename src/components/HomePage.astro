@@ -153,30 +153,78 @@ const reviews = [
   </section>
   <div class="wrapper">
     <div class="stack">
-      <Image src={astroLogo} alt="astro logo" height={45} />
-      <Image src={tsLogo} alt="typescript logo" height={70} />
-      <Image src={djangoLogo} alt="django logo" height={40} />
-      <Image src={tailwindLogo} alt="tailwind css logo" height={45} />
-      <Image src={reactLogo} alt="reactjs logo" height={70} />
-      <Image src={nextjsLogo} alt="nextjs" height={30} />
-      <Image src={pythonLogo} alt="python logo" height={70} />
-      <Image src={fastapiLogo} alt="fastapi logo" height={50} />
-      <Image src={astroLogo} alt="astro logo" height={45} class="duplicate" />
-      <Image src={tsLogo} alt="typescript logo" height={70} class="duplicate" />
-      <Image src={djangoLogo} alt="django logo" height={30} class="duplicate" />
+      <Image src={astroLogo} alt="astro logo" height={45} densities={[2, 3]} />
+      <Image src={tsLogo} alt="typescript logo" height={70} densities={[2, 3]} />
+      <Image src={djangoLogo} alt="django logo" height={40} densities={[2, 3]} />
       <Image
         src={tailwindLogo}
         alt="tailwind css logo"
         height={45}
+        densities={[2, 3]}
+      />
+      <Image src={reactLogo} alt="reactjs logo" height={70} densities={[2, 3]} />
+      <Image src={nextjsLogo} alt="nextjs" height={30} densities={[2, 3]} />
+      <Image src={pythonLogo} alt="python logo" height={70} densities={[2, 3]} />
+      <Image
+        src={fastapiLogo}
+        alt="fastapi logo"
+        height={50}
+        densities={[2, 3]}
+      />
+      <Image
+        src={astroLogo}
+        alt="astro logo"
+        height={45}
+        densities={[2, 3]}
         class="duplicate"
       />
-      <Image src={reactLogo} alt="reactjs logo" height={70} class="duplicate" />
-      <Image src={nextjsLogo} alt="nextjs" height={35} class="duplicate" />
-      <Image src={pythonLogo} alt="python logo" height={70} class="duplicate" />
+      <Image
+        src={tsLogo}
+        alt="typescript logo"
+        height={70}
+        densities={[2, 3]}
+        class="duplicate"
+      />
+      <Image
+        src={djangoLogo}
+        alt="django logo"
+        height={30}
+        densities={[2, 3]}
+        class="duplicate"
+      />
+      <Image
+        src={tailwindLogo}
+        alt="tailwind css logo"
+        height={45}
+        densities={[2, 3]}
+        class="duplicate"
+      />
+      <Image
+        src={reactLogo}
+        alt="reactjs logo"
+        height={70}
+        densities={[2, 3]}
+        class="duplicate"
+      />
+      <Image
+        src={nextjsLogo}
+        alt="nextjs"
+        height={35}
+        densities={[2, 3]}
+        class="duplicate"
+      />
+      <Image
+        src={pythonLogo}
+        alt="python logo"
+        height={70}
+        densities={[2, 3]}
+        class="duplicate"
+      />
       <Image
         src={fastapiLogo}
         alt="fastapi logo"
         height={40}
+        densities={[2, 3]}
         class="duplicate"
       />
     </div>
@@ -286,7 +334,7 @@ const reviews = [
       <h2 class="textcenter" set:html={t('case-studies.title')} />
       <p set:html={t('case-studies.text')} />
       <div class="large-grid">
-        {projects.map((p) => <ProjectCardLarge t={t} {...p} />)}
+        {projects.map((p) => <ProjectCardLarge t={t} {...p} eager />)}
       </div>
     </div>
     <div class="center">

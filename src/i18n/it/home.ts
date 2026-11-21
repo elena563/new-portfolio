@@ -62,7 +62,7 @@ export default {
 
   'contact.title': 'Mettiamoci in contatto',
   'contact.text': `<p>Se stai cercando qualcuno per un progetto, per collaborare o anche solo per fare due chiacchiere, contattami: sarò felice di risponderti.</p>`,
-  'contact.or': 'o',
+  'contact.or': 'oppure',
   'contact.form.name': 'Nome',
   'contact.form.email': 'Email',
   'contact.form.message': 'Messaggio',

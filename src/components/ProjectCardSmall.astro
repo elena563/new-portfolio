@@ -25,7 +25,14 @@ const {
   data-order-website={order?.website}
 >
   <div class="small-content">
-    <Image src={img} alt={alt} loading="lazy" />
+    <Image
+      src={img}
+      alt={alt}
+      width={640}
+      widths={[320, 480, 640, 800]}
+      sizes="(max-width: 600px) 90vw, (max-width: 900px) 40vw, 320px"
+      loading="lazy"
+    />
     <div class="projtext">
       <h4>{title}</h4>
       {

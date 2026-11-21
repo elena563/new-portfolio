@@ -3,29 +3,164 @@ const { title, description, lang } = Astro.props;
 import '../assets/css/style.css';
 import '../assets/css/responsive.css';
 import favicon from '../assets/immagini/favicon192.png';
-import elenaWeb from '../assets/immagini/elena-web.webp';
+import elenaWeb from '../assets/immagini/completelogonew.webp';
 import { getImage } from 'astro:assets';
+import { projects as projectsData } from '../data/projects';
 
 const ogImage = await getImage({ src: elenaWeb, width: 1200 });
 const ogImageUrl = new URL(ogImage.src, Astro.site).toString();
 
-const schema = JSON.stringify({
-  '@context': 'https://schema.org',
+const site = Astro.site ?? new URL('https://elenazen.it');
+const pathname = Astro.url.pathname;
+const path = pathname === '/' ? '/' : `${pathname.replace(/\/+$/, '')}/`;
+const isEnglish = path.startsWith('/en/');
+const itPath = isEnglish ? path.replace(/^\/en/, '/it') : path;
+const enPath = isEnglish
+  ? path
+  : path === '/'
+    ? '/en/'
+    : `/en${path.replace(/^\/it/, '')}`;
+
+const canonical = new URL(path, site).toString();
+const itUrl = new URL(itPath, site).toString();
+const enUrl = new URL(enPath, site).toString();
+
+const cleanPath = path.replace(/\/+$/, '') || '/';
+const isHome = cleanPath === '/' || cleanPath === '/it' || cleanPath === '/en';
+const isPortfolio = cleanPath.endsWith('/portfolio');
+const isPrivacy = cleanPath.endsWith('/privacy');
+const currentLang = lang === 'en' ? 'en' : 'it';
+
+const itHomeUrl = new URL('/it/', site).toString();
+const enHomeUrl = new URL('/en/', site).toString();
+const homeUrl = currentLang === 'en' ? enHomeUrl : itHomeUrl;
+const siteUrl = `${site.origin}/`;
+
+const person = {
   '@type': 'Person',
+  '@id': `${siteUrl}#person`,
   name: 'Elena Zen',
-  url: 'https://elenazen.it',
-  inLanguage: 'it',
+  url: siteUrl,
+  image: ogImageUrl,
+  jobTitle: 'Full-stack Web Developer',
+  description:
+    currentLang === 'en'
+      ? 'Full-stack web developer specializing in web applications, technical SEO, and data science.'
+      : 'Sviluppatrice web full-stack specializzata in applicazioni web, SEO tecnica e data science.',
+  knowsAbout: [
+    'Web Development',
+    'Full-stack Development',
+    'Django',
+    'Python',
+    'JavaScript',
+    'TypeScript',
+    'Astro',
+    'React',
+    'Next.js',
+    'Technical SEO',
+    'Data Analysis',
+    'Machine Learning',
+    'Natural Language Processing',
+  ],
   sameAs: [
     'https://www.linkedin.com/in/elena-zen-771388294/',
     'https://github.com/elena563',
     'https://it.fiverr.com/elena_zen?public_mode=true',
   ],
-  jobTitle: 'Full-stack Web Developer',
-  image: ogImageUrl,
   worksFor: {
     '@type': 'Organization',
     name: 'Freelance',
   },
+  address: {
+    '@type': 'PostalAddress',
+    addressCountry: 'IT',
+  },
+};
+
+const website = {
+  '@type': 'WebSite',
+  '@id': `${siteUrl}#website`,
+  url: siteUrl,
+  name: 'Elena Zen',
+  alternateName: 'Elena Zen Portfolio',
+  inLanguage: ['it', 'en'],
+  publisher: { '@id': `${siteUrl}#person` },
+};
+
+const pageId = `${canonical}#webpage`;
+
+const pageNode = isHome
+  ? {
+      '@type': 'ProfilePage',
+      '@id': pageId,
+      url: canonical,
+      name: title,
+      description,
+      inLanguage: currentLang,
+      isPartOf: { '@id': `${siteUrl}#website` },
+      about: { '@id': `${siteUrl}#person` },
+      mainEntity: { '@id': `${siteUrl}#person` },
+    }
+  : isPortfolio
+    ? {
+        '@type': 'CollectionPage',
+        '@id': pageId,
+        url: canonical,
+        name: title,
+        description,
+        inLanguage: currentLang,
+        isPartOf: { '@id': `${siteUrl}#website` },
+        mainEntity: {
+          '@type': 'ItemList',
+          itemListElement: projectsData
+            .filter((p) => p.url || p.readme)
+            .map((p, index) => ({
+              '@type': 'ListItem',
+              position: index + 1,
+              name: p.title[currentLang],
+              url: p.url ?? p.readme,
+            })),
+        },
+      }
+    : {
+        '@type': 'WebPage',
+        '@id': pageId,
+        url: canonical,
+        name: title,
+        description,
+        inLanguage: currentLang,
+        isPartOf: { '@id': `${siteUrl}#website` },
+      };
+
+const graph: object[] = [person, website, pageNode];
+
+if (!isHome) {
+  graph.push({
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      {
+        '@type': 'ListItem',
+        position: 1,
+        name: 'Home',
+        item: homeUrl,
+      },
+      {
+        '@type': 'ListItem',
+        position: 2,
+        name: isPrivacy
+          ? currentLang === 'en'
+            ? 'Privacy Policy'
+            : 'Privacy e Cookie Policy'
+          : 'Portfolio',
+        item: canonical,
+      },
+    ],
+  });
+}
+
+const schema = JSON.stringify({
+  '@context': 'https://schema.org',
+  '@graph': graph,
 });
 ---
 
@@ -53,17 +188,22 @@ const schema = JSON.stringify({
     <link rel="icon" type="image/png" href={favicon.src} />
     <meta name="description" content={description} />
     <title>{title}</title>
-    <link rel="alternate" hreflang="it" href="https://elenazen.it/" />
-    <link rel="alternate" hreflang="en" href="https://elenazen.it/en/" />
-    <link rel="canonical" href="https://elenazen.it/" />
+    <link rel="alternate" hreflang="it" href={itUrl} />
+    <link rel="alternate" hreflang="en" href={enUrl} />
+    <link rel="alternate" hreflang="x-default" href={itUrl} />
+    <link rel="canonical" href={canonical} />
 
     <!-- Open Graph / Facebook -->
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://elenazen.it/" />
+    <meta property="og:url" content={canonical} />
     <meta property="og:image" content={ogImageUrl} />
-    <meta property="og:locale" content="it_IT" />
+    <meta property="og:locale" content={isEnglish ? 'en_US' : 'it_IT'} />
+    <meta
+      property="og:locale:alternate"
+      content={isEnglish ? 'it_IT' : 'en_US'}
+    />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image" />
