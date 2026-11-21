@@ -206,7 +206,7 @@ input {
   display: block;
   font-size: var(--size-sm);
   font-family: var(--font-special);
-  color: var(--primary-color);
+  color: var(--primary-original);
   line-height: 1.8;
   letter-spacing: 1.6px;
 }
@@ -922,7 +922,8 @@ nav {
 .badge.flask,
 .badge.nextjs,
 .badge.langchain,
-.badge.expressjs {
+.badge.expressjs,
+.badge.shadcnui {
   color: #1a1a1a;
   background-color: #eaeaea;
   border-color: #1a1a1a;

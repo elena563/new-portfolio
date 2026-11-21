@@ -73,7 +73,7 @@ export const projects: Project[] = [
       featured: 1,
       webapp: 2,
     },
-    url: 'https://mamachef.alwaysdata.net/',
+    url: 'https://mamachef.elenazen.it/',
     readme: 'https://github.com/elena563/mamachef',
     preview: true,
     repo_visibility: true,
@@ -215,7 +215,7 @@ Mi sono inoltre occupata delle scelte tecniche, della manutenzione e degli inter
         },
         {
           title: 'Machine Learning',
-          text: `Il mio background in statistica mi ha permesso di contribuire anche all'analisi dei dati di prenotazione. Ho iniziato un'attività di analisi previsionale che parte dall'estrazione, dalla pulizia e dall'analisi esplorativa dei dati e che proseguirà con la definizione e la validazione del modello.`,
+          text: `Il mio background in statistica mi ha permesso di contribuire anche all'analisi dei dati di prenotazione. Ho seguito un'attività di analisi previsionale che è partita dall'estrazione, dalla pulizia e dall'analisi esplorativa dei dati, è proseguita con la definizione e la validazione del modello. Dopo l'integrazione della pipeline in piattaforma, il progetto prosegue con l'ulteriore affinamento del modello.`,
         },
       ],
       en: [
@@ -230,7 +230,7 @@ I also took care of technical decisions, maintenance, and necessary intervention
         },
         {
           title: 'Machine Learning',
-          text: `My background in statistics has allowed me to contribute to the analysis of booking data. I have started an activity of predictive analysis that begins with data extraction, cleaning, and exploratory analysis, and will continue with the definition and validation of the model.`,
+          text: `My background in statistics has also enabled me to contribute to the analysis of booking data. I worked on a predictive analysis project that began with data extraction, cleaning, and exploratory analysis, followed by the definition and validation of a model. After integrating the pipeline into the platform, the project is now continuing with further refinement of the model.`,
         },
       ],
     },
@@ -363,6 +363,59 @@ The work is still in progress, with the goal of preparing the product for sale.`
     },
   },
   {
+    classes: 'website',
+    card_dim: 'large',
+    title: {
+      it: 'Hotel Sogno in Maremma',
+      en: 'Hotel Sogno in Maremma',
+    },
+    description: {
+      it: 'Hotel Sogno in Maremma è un progetto di sito web per un hotel 4 stelle immaginario nella Maremma toscana in Italia.',
+      en: 'Hotel Sogno in Maremma is a website project for an imaginary 4-star hotel in the Tuscan Maremma, Italy.',
+    },
+    description_more: {
+      it: 'Il progetto è nato nel 2023 tra i primi siti statici e semplici a cui ho lavorato. Nel 2026, è stato ripreso, ridisegnato e migrato da HTML a Next.js, aggiungendo diverse nuove funzionalità, tra cui il multilingua e il sistema di prenotazione.',
+      en: 'The project began in 2023 as one of the first simple, static sites I worked on. In 2026, it was revisited, redesigned, and migrated from HTML to Next.js, with several new features added, including multilingual support and a booking system.',
+    },
+    img: bannerHotel,
+    alt: 'Progetto di sito web Hotel Sogno in Maremma',
+    url: 'https://hotel-sogno-in-maremma.vercel.app/',
+    readme: 'https://github.com/elena563/hotel_sogno_in_maremma',
+    preview: true,
+    repo_visibility: true,
+    badges: ['Nextjs', 'tailwindcss', 'Figma', 'shadcnui', 'PostgreSQL'],
+    more_info: {
+      it: [
+        {
+          title: 'Design',
+          text: `In primo luogo è stato effettuato un completo redesign, progettato su Figma, volto a rendere l'estetica del sito più apprezzabile, cercando di mantenerne l'identità visiva, è stato conservato il font principale, sono stati modificati leggermente i colori principali e introdotte nuove pagine e sezioni con nuovi layout. <br>Sono stati utilizzati componenti dalla libreria Shadcn/ui e generate alcune immagini con AI, data l'indisponibilità di immagini altrettanto accurate online.`,
+        },
+        {
+          title: 'Prenotazione',
+          text: `Il vecchio sito verificava le disponibilità e calcolava i prezzi con uno script JavaScript rudimentale. Da quel punto di partenza è stata sviluppata un'api che legge da un piccolo database PostgreSQL le camere disponibili tra 12 istanze delle 4 tipologie presentate. Per ognuna è calcolato il prezzo in base alle variabili, ed è infine possibile prenotare, ricevendo una email di conferma, se la mail inserita è valida.`,
+        },
+        {
+          title: 'Pannello Admin',
+          text: `Per dare ulteriore prova del funzionamento del flusso di prenotazione, è stata resa disponibile pubblicamente una piccola ed essenziale dashboard admin, che mostra le prenotazioni effettuate, insieme ad alcune preinserite a scopo visivo. Il pannello è accessibile all'endpoint /admin con credenziali user qualsiasi e password: hotel-admin.`,
+        },
+      ],
+      en: [
+        {
+          title: 'Design',
+          text: `First, a complete redesign was carried out using Figma, aimed at enhancing the site's aesthetic appeal while preserving its existing visual identity. The primary font was retained, the main color palette was slightly adjusted, and new pages and sections with fresh layouts were introduced.<br> Components from the Shadcn/ui library were utilized, and some images were generated using AI, as equally precise imagery was not available online.`,
+        },
+        {
+          title: 'Booking',
+          text: `The old website checked availability and calculated prices with a basic JavaScript script. Starting from that point, an API was developed that reads from a small PostgreSQL database to find available rooms among 12 instances of the 4 presented types. For each, the price is calculated based on variables, and it is finally possible to book, receiving a confirmation email if the entered email is valid.`,
+        },
+        {
+          title: 'Admin Panel',
+          text: `To further demonstrate the functionality of the booking flow, a small and essential admin dashboard has been made publicly available, showing the bookings made along with some pre-inserted ones for visual purposes. The panel is accessible at the /admin endpoint with any user credentials and the password: hotel-admin.`,
+        },
+      ],
+    },
+  },
+  {
     classes: 'featured website',
     card_dim: 'small',
     title: {
@@ -490,25 +543,6 @@ The work is still in progress, with the goal of preparing the product for sale.`
     preview: true,
     repo_visibility: true,
     badges: ['Reactjs'],
-  },
-  {
-    classes: 'website',
-    card_dim: 'small',
-    title: {
-      it: 'Hotel Sogno in Maremma',
-      en: 'Hotel Sogno in Maremma',
-    },
-    description: {
-      it: 'Sito web per un hotel 4 stelle nella Maremma toscana in Italia',
-      en: 'Website for a charming 4 stars hotel nestled in the heart of the Tuscan Maremma, Italy',
-    },
-    img: bannerHotel,
-    alt: 'Progetto di sito web Hotel Sogno in Maremma',
-    url: 'https://hotelsognoinmaremma.netlify.app/',
-    readme: 'https://github.com/elena563/hotel_sogno_in_maremma',
-    preview: true,
-    repo_visibility: true,
-    badges: ['Javascript', 'css'],
   },
   {
     classes: 'featured data',
