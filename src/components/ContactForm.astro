@@ -52,6 +52,7 @@ const messages = {
     class="cf-turnstile"
     data-sitekey="0x4AAAAAAE-jtFogE4wgFePH"
     data-theme="auto"
+    data-error-callback="onTurnstileError"
     tabindex="-1"
   >
   </div>
@@ -59,6 +60,18 @@ const messages = {
   <button class="btn violet" type="submit">{t('contact.form.submit')}</button>
   <p id="form-status" role="status" aria-live="polite"></p>
 </form>
+
+<script is:inline>
+  window.onTurnstileError = function (code) {
+    console.warn('Turnstile error', code);
+    if (window.turnstile) {
+      setTimeout(function () {
+        window.turnstile.reset();
+      }, 1500);
+    }
+    return true;
+  };
+</script>
 
 <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer
 ></script>
@@ -79,6 +92,9 @@ const messages = {
   const messages = JSON.parse(
     form?.getAttribute('data-messages') ?? '{}'
   ) as Record<string, string>;
+  const turnstile = window as typeof window & {
+    turnstile?: { reset: () => void };
+  };
 
   form?.addEventListener('submit', async (e) => {
     e.preventDefault();
@@ -98,6 +114,11 @@ const messages = {
 
     if (!token) {
       if (status) status.textContent = messages.captcha;
+      try {
+        turnstile.turnstile?.reset();
+      } catch (err) {
+        console.warn('Captcha reset non riuscito', err);
+      }
       turnstileEl?.focus();
       return;
     }
@@ -119,9 +140,6 @@ const messages = {
 
       if (res.ok) {
         form.reset();
-        const turnstile = window as typeof window & {
-          turnstile?: { reset: () => void };
-        };
         try {
           turnstile.turnstile?.reset();
         } catch (err) {
