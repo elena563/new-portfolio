@@ -25,6 +25,19 @@ export default {
   'project.discover-more': 'Discover More',
   'project.discover-less': 'Show Less',
 
+  'webapps.eyebrow': 'Web Applications',
+  'webapps.title': 'Software built on <span>real</span> needs',
+  'webapps.text': `I build custom web applications and digital tools designed to solve practical problems. From new product ideas to existing systems, I work on software that makes processes simpler, information more accessible and everyday tasks easier to manage.<br>
+Whether developing a new application or contributing to an existing product, I focus on practical solutions, maintainable code and thoughtful technical decisions.
+<br><br>
+In this page you can read and see something about what I do, how I work, and more below I’ll show what I am experimenting, especially in AI field, because I am getting really passionate of all this.`,
+  'webapps.build': 'building',
+  'webapps.discover': 'discovering<br>comprehending',
+  'webapps.solutions.title': 'What I build: web solutions',
+  'lab.eyebrow': 'Laboratory',
+  'lab.title': 'Everyone is talking about <span>AI</span> ...',
+  'lab.text': `I am exploring the world of Artificial Intelligence, experimenting with its applications in web development and digital products. From machine learning to natural language processing, I am discovering how AI can enhance user experiences, automate processes, and create innovative solutions.<br>`,
+
   'privacy.text': `<p>This website collects data through Google Analytics to analyze usage and improve user experience. The data collected is anonymous and does not personally identify users.</p>
 		<p>No other personal information is collected through this site.</p>
 		<p>Data collected by Google Analytics includes anonymized IP addresses, browser type, pages visited, and duration of visits.</p>

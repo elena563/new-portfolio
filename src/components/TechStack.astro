@@ -1,0 +1,152 @@
+---
+import { Icon } from "astro-icon/components";
+
+type Size = "sm" | "md" | "lg";
+interface Tech {
+  name: string;
+  icon: string;
+  color?: string;
+  size?: Size;
+  iconSize?: number;
+}
+
+const TECH: Tech[] = [
+  { name: "Python", icon: "logos:python", size: "lg" },
+  { name: "React", icon: "simple-icons:react", color: "#61DAFB", size: "lg" },
+  { name: "Astro", icon: "logos:astro-icon", color: "#BC52EE", size: "md" },
+  { name: "TypeScript", icon: "simple-icons:typescript", color: "#3178C6", size: "md" },
+  { name: "Django", icon: "simple-icons:django", color: "#092E20", size: "md" },
+  { name: "PostgreSQL", icon: "logos:postgresql", color: "#4169E1", size: "md" },
+  { name: "FastAPI", icon: "simple-icons:fastapi", color: "#009688" },
+  { name: "MongoDB", icon: "simple-icons:mongodb", color: "#47A248" },
+  { name: "Pandas", icon: "logos:pandas-icon", color: "#150458" },
+  { name: "NumPy", icon: "logos:numpy", color: "#013243" },
+  { name: "scikit-learn", icon: "simple-icons:scikitlearn", color: "#F7931E" },
+  { name: "Figma", icon: "devicon:figma", color: "#F24E1E", size: "sm" },
+  { name: "Next.js", icon: "simple-icons:nextdotjs", color: "#000000", size: "lg" },
+  { name: "Tailwind", icon: "simple-icons:tailwindcss", color: "#06B6D4", size: "md" },
+  { name: "Vite", icon: "simple-icons:vite", color: "#646CFF", size: "md" },
+  { name: "Git", icon: "simple-icons:git", color: "#F05032", size: "md" },
+  { name: "Docker", icon: "simple-icons:docker", color: "#2496ED", size: "md" },
+];
+---
+
+<section id="techstack">
+  <h2>My tech stack</h2>
+  <div class="tech">
+    <div id="tech-stack" class="tech-stack">
+      {
+    TECH.map(({ name, icon, color, size = "sm", iconSize }, i) => {
+      // start position (far away)
+      const dx = Math.round(Math.sin(i * 12.9898) * 400);
+      const dy = Math.round(Math.cos(i * 78.233) * 300);
+      // final "messy" resting offset
+      const fx = Math.round(Math.cos(i * 2.3) * 16);
+      const fy = Math.round(Math.sin(i * 1.7) * 30);
+      return (
+        <div
+          class:list={["bubble", size, { full: !color }]}
+          style={`--dx:${dx}px; --dy:${dy}px; --fx:${fx}px; --fy:${fy}px; --delay:${i * 70}ms${iconSize ? `; --icon:${iconSize}%` : ""}`}
+          title={name}
+          aria-label={name}
+        >
+          <Icon name={icon} style={color ? `color:${color}` : undefined} />
+        </div>
+      );
+    })
+  }
+    </div>
+  </div>
+</section>
+
+<style>
+  .tech {
+    max-width: 1250px;
+    margin: 0 auto;
+    padding: 1.5rem;
+    border-radius: 1.5rem;
+    background: var(--violet-light);
+  }
+  .tech h2 {
+    margin: 0 0 1.5rem;
+    font-size: 1.875rem;
+    color: #3b0764;
+  }
+
+  .bubble {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: #fff;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+
+    /* start state: far away, small, invisible */
+    opacity: 0;
+    transform: translate(var(--dx), var(--dy)) scale(0.2);
+    transition:
+      transform 1s cubic-bezier(0.34, 1.56, 0.64, 1) var(--delay),
+      opacity 1s ease var(--delay);
+  }
+ .tech-stack {
+  --k: 0.6; /* mess amplitude: smaller on mobile */
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 2rem 0.5rem; /* room for the offsets, since overflow is hidden */
+  overflow: hidden;
+}
+
+.tech-stack.is-visible .bubble {
+  opacity: 1;
+  transform: translate(calc(var(--fx) * var(--k)), calc(var(--fy) * var(--k)));
+}
+
+  /* sizes: the icon scales with font-size */
+  .sm { width: 4rem; height: 4rem; --icon: 48%; }
+  .md { width: 5rem; height: 5rem; --icon: 54%; }
+  .lg { width: 6rem; height: 6rem; --icon: 60%; }
+
+  .bubble :global(svg) {
+    width: var(--icon);
+    height: var(--icon);
+    transition: transform 0.2s;
+  }
+
+  .bubble:hover :global(svg) {
+    transform: scale(1.1);
+  }
+@media (min-width: 768px) {
+  .tech { padding: 2.5rem; }
+  .tech-stack { --k: 1; gap: 0.75rem; }
+  .sm { width: 5rem; height: 5rem; font-size: 2.25rem; }
+  .md { width: 6rem; height: 6rem; font-size: 3rem; }
+  .lg { width: 8rem; height: 8rem; font-size: 3.75rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bubble {
+    opacity: 1;
+    transform: translate(calc(var(--fx) * var(--k)), calc(var(--fy) * var(--k)));
+    transition: none;
+  }
+}
+</style>
+
+<script>
+  const el = document.querySelector<HTMLElement>("#tech-stack");
+  if (el) {
+    const obs = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting) {
+          el.classList.add("is-visible");
+          obs.disconnect(); // play only once
+        }
+      },
+      { threshold: 0.3 }
+    );
+    obs.observe(el);
+  }
+</script>

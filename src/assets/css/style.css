@@ -102,7 +102,11 @@ h4 {
   letter-spacing: 1.6px;
 }
 
-h1 {
+h1{
+  font-size: 4rem;
+  margin-bottom: var(--margin-lg);
+}
+#aboutme h1 {
   font-weight: bold;
   font-size: 1.5rem;
   color: var(--accent-orange);
@@ -197,6 +201,33 @@ input {
 .headline span {
   color: var(--accent-violet);
 }
+#webapps h1 span {
+  color: var(--primary-color);
+}
+#lab h1 span {
+  color: var(--bg-color);
+}
+#lab{
+  background-color: var(--primary-color);
+}
+#lab .subtitle {
+  color: var(--bg-color);
+}
+.pillar{
+  text-align: right;
+  font-family: var(--font-header);
+  font-size: 8rem;
+  font-weight: bold;
+  display: block;
+  width: 100%;
+  opacity: 0.1;
+  position: absolute;
+  right: max(2%, 15px);
+}
+#lab .pillar {
+  color: var(--bg-color);
+  opacity: 0.30;
+}
 .approach {
   font-weight: bold;
   font-size: 1.2em;
@@ -209,6 +240,7 @@ input {
   color: var(--primary-original);
   line-height: 1.8;
   letter-spacing: 1.6px;
+  font-weight: bold;
 }
 .anchor {
   color: #271b46;
@@ -368,22 +400,26 @@ iconify-icon {
 }
 
 /* sections */
-section > div {
+section > div, main > div {
   max-width: 1350px;
   margin: 0 auto;
 }
 #aboutme,
 #portfolio,
+#techstack,
 .footcont,
 .policies,
 #services,
 .reviews,
 #projects,
+#webapps,
+#lab,
 footer,
+#solutions,
 .why-me {
   padding: var(--margin-2xl) max(2%, 15px);
 }
-#aboutme {
+#aboutme, #techstack {
   background-color: var(--violet-light);
 }
 #projects {

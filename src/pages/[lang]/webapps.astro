@@ -1,0 +1,83 @@
+---
+import Header from '../../components/Header.astro';
+import Layout from '../../layouts/Layout.astro';
+import Footer from '../../components/Footer.astro';
+import TechStack from '../../components/TechStack.astro';
+import { languages, makeT } from '../../i18n/ui';
+
+export function getStaticPaths() {
+  return languages.map((lang) => ({ params: { lang } }));
+}
+
+const { lang } = Astro.params;
+const t = makeT(lang);
+---
+
+<Layout
+  lang={lang}
+  title="Portfolio | Elena Zen · Full-Stack Web Developer"
+  description={t('portfolio.meta-description')}
+>
+  <Header page="webapps" t={t} lang={lang} />
+  <main id="webapps">
+    <div>
+      <p class="subtitle" set:html={t('webapps.eyebrow')} />
+      <h1 set:html={t('webapps.title')} />
+      <p set:html={t('webapps.text')} />
+      <div class="btncont">
+          <a
+            href="#contacts"
+            rel="noopener noreferrer"
+            class="btn violet"
+            set:html={t('hero.cta1')}
+          />
+          <a
+            href="#projects"
+            rel="noopener noreferrer"
+            class="btn2"
+            set:html={t('hero.cta2')}
+          />
+        </div>
+      <span class="pillar" set:html={t('webapps.build')} />
+    </div>
+  </main>
+  <section>
+    <div id="solutions">
+      <h2 set:html={t('webapps.solutions.title')} />
+    </div>
+  </section>
+  <TechStack />
+  <section>
+    <div id="casestudy">
+      <h2 set:html={t('webapps.solutions.title')} />
+    </div>
+  </section>
+  <div id="lab">
+    <div>
+      <p class="subtitle" set:html={t('lab.eyebrow')} />
+      <h1 set:html={t('lab.title')} />
+      <p set:html={t('lab.text')} />
+      <div class="btncont">
+          <a
+            href="#contacts"
+            rel="noopener noreferrer"
+            class="btn violet"
+            set:html={t('hero.cta1')}
+          />
+          <a
+            href="#projects"
+            rel="noopener noreferrer"
+            class="btn2"
+            set:html={t('hero.cta2')}
+          />
+        </div>
+      <span class="pillar" set:html={t('webapps.discover')} />
+    </div>
+    <section id="labstudy">
+      <div id="solutions">
+        <h2 set:html={t('webapps.solutions.title')} />
+      </div>
+    </section>
+  </div>
+  <Footer lang={lang} t={t} />
+</Layout>

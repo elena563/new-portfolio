@@ -25,6 +25,19 @@ export default {
   'project.discover-more': 'Scopri di più',
   'project.discover-less': 'Mostra meno',
 
+  'webapps.eyebrow': 'Applicazioni Web',
+  'webapps.title': 'Software costruito su esigenze <span>reali</span>',
+  'webapps.text': `Costruisco applicazioni web personalizzate e strumenti digitali progettati per risolvere problemi pratici. Dalle nuove idee di prodotto ai sistemi esistenti, lavoro su software che semplifica i processi, rende le informazioni più accessibili e facilita la gestione delle attività quotidiane.<br>
+Sia nello sviluppo di una nuova applicazione che nel contributo a un prodotto esistente, mi concentro su soluzioni pratiche, codice manutenibile e decisioni tecniche ponderate.
+<br><br>
+In questa pagina puoi leggere e vedere qualcosa su ciò che faccio, come lavoro e, più in basso, ti mostrerò cosa sto sperimentando, soprattutto nel campo dell'IA, perché mi sto appassionando davvero a tutto questo.`,
+  'webapps.build': 'costruire',
+  'webapps.discover': 'scoprire<br>comprendere',
+  'webapps.solutions.title': 'Cosa costruisco: soluzioni web',
+  'lab.eyebrow': 'Laboratorio',
+  'lab.title': 'Tutti parlano di <span>IA</span> ...',
+  'lab.text': `Sto esplorando il mondo dell'Intelligenza Artificiale, sperimentando le sue applicazioni nello sviluppo web e nei prodotti digitali. Dal machine learning al natural language processing, sto scoprendo come l'IA possa migliorare l'esperienza utente, automatizzare i processi e creare soluzioni innovative.<br>`,
+
   'privacy.text': `<p>Questo sito raccoglie dati tramite Google Analytics per analizzare l'utilizzo e migliorare l'esperienza utente. I dati raccolti sono anonimi e non identificano personalmente gli utenti.</p>
 		<p>Non raccogliamo altre informazioni personali attraverso il sito.</p>
 		<p>I dati raccolti da Google Analytics includono informazioni come indirizzo IP anonimizzato, tipo di browser, pagine visitate e durata della visita.</p>
