@@ -34,6 +34,11 @@ In questa pagina puoi leggere e vedere qualcosa su ciò che faccio, come lavoro 
   'webapps.build': 'costruire',
   'webapps.discover': 'scoprire<br>comprendere',
   'webapps.solutions.title': 'Cosa costruisco: soluzioni web',
+  'webapps.solutions.card1.title': 'SaaS & MVP',
+  'webapps.solutions.card2.title': 'Dashboard & Strumenti per i dati',
+  'webapps.solutions.card3.title': 'Software di gestione',
+  'webapps.solutions.card4.title': 'Portali & Aree Riservate',
+
   'lab.eyebrow': 'Laboratorio',
   'lab.title': 'Tutti parlano di <span>IA</span> ...',
   'lab.text': `Sto esplorando il mondo dell'Intelligenza Artificiale, sperimentando le sue applicazioni nello sviluppo web e nei prodotti digitali. Dal machine learning al natural language processing, sto scoprendo come l'IA possa migliorare l'esperienza utente, automatizzare i processi e creare soluzioni innovative.<br>`,

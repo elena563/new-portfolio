@@ -31,11 +31,12 @@ const TECH: Tech[] = [
 ];
 ---
 
-<section id="techstack">
-  <h2>My tech stack</h2>
-  <div class="tech">
-    <div id="tech-stack" class="tech-stack">
-      {
+<section id="techstack" class="section">
+  <div class="container">
+    <h2>My tech stack</h2>
+    <div class="tech">
+      <div id="tech-stack" class="tech-stack">
+        {
     TECH.map(({ name, icon, color, size = "sm", iconSize }, i) => {
       // start position (far away)
       const dx = Math.round(Math.sin(i * 12.9898) * 400);
@@ -57,12 +58,11 @@ const TECH: Tech[] = [
   }
     </div>
   </div>
+  </div>
 </section>
 
 <style>
   .tech {
-    max-width: 1250px;
-    margin: 0 auto;
     padding: 1.5rem;
     border-radius: 1.5rem;
     background: var(--violet-light);

@@ -115,8 +115,8 @@ const reviews = [
       </div>
     </section>
   </main>
-  <section id="aboutme">
-    <div>
+  <section id="aboutme" class="section">
+    <div class="container">
       <div>
         <div style="margin-bottom: 50px;">
           <h2 style="text-align: left;">{t('about.title')}</h2>
@@ -229,8 +229,8 @@ const reviews = [
       />
     </div>
   </div>
-  <section>
-    <div class="why-me">
+  <section class="section">
+    <div class="container why-me">
       <h2 class="textcenter" set:html={t('why-me.title')} />
       <div class="why-me-cont">
         <div>
@@ -266,8 +266,8 @@ const reviews = [
       </div>
     </div>
   </section>
-  <section id="services">
-    <div>
+  <section id="services" class="section">
+    <div class="container">
       <h2 class="textcenter" set:html={t('solutions.title')} />
       <div class="swiper mySwiper1">
         <ul class="list swiper-wrapper">
@@ -329,15 +329,15 @@ const reviews = [
       </div>
     </div>
   </section>
-  <section id="projects">
-    <div>
+  <section id="projects" class="section">
+    <div class="container">
       <h2 class="textcenter" set:html={t('case-studies.title')} />
       <p set:html={t('case-studies.text')} />
       <div class="large-grid">
         {projects.map((p) => <ProjectCardLarge t={t} {...p} eager />)}
       </div>
     </div>
-    <div class="center">
+    <div class="center container">
       <a
         href={`/${currentLang}/portfolio`}
         rel="noopener noreferrer"
@@ -347,28 +347,30 @@ const reviews = [
     </div>
   </section>
 </Layout>
-<section class="reviews">
-  <h2 class="textcenter" set:html={t('reviews.title')} />
-  <div class="swiper mySwiper2">
-    <div class="swiper-wrapper">
-      {
-        reviews.map((p) => (
-          <div class="review swiper-slide">
-            <div class="clientrev">
-              <b>{p.username}</b>
-              <Image src={fiverrLogo} alt="fiverr logo" width={30} />
+<section class="reviews section">
+  <div class="container">
+    <h2 class="textcenter" set:html={t('reviews.title')} />
+    <div class="swiper mySwiper2">
+      <div class="swiper-wrapper">
+        {
+          reviews.map((p) => (
+            <div class="review swiper-slide">
+              <div class="clientrev">
+                <b>{p.username}</b>
+                <Image src={fiverrLogo} alt="fiverr logo" width={30} />
+              </div>
+              <Image src={fiveStars} alt="5 stars review" height={30} />
+              <p>{p.review}</p>
             </div>
-            <Image src={fiveStars} alt="5 stars review" height={30} />
-            <p>{p.review}</p>
-          </div>
-        ))
-      }
+          ))
+        }
+      </div>
     </div>
   </div>
 </section>
 
-<div id="contacts">
-  <div>
+<div id="contacts" class="section">
+  <div class="container">
     <div class="footcont">
       <div class="getintouch">
         <h2 class="textcenter" set:html={t('contact.title')} />
@@ -386,6 +388,6 @@ const reviews = [
         </div>
       </div>
     </div>
-    <Footer t={t} lang={currentLang} />
   </div>
 </div>
+<Footer t={t} lang={currentLang} />

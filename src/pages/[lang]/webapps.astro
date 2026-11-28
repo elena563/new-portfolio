@@ -4,6 +4,7 @@ import Layout from '../../layouts/Layout.astro';
 import Footer from '../../components/Footer.astro';
 import TechStack from '../../components/TechStack.astro';
 import { languages, makeT } from '../../i18n/ui';
+import { Icon } from "astro-icon/components";
 
 export function getStaticPaths() {
   return languages.map((lang) => ({ params: { lang } }));
@@ -19,8 +20,8 @@ const t = makeT(lang);
   description={t('portfolio.meta-description')}
 >
   <Header page="webapps" t={t} lang={lang} />
-  <main id="webapps">
-    <div>
+  <main id="webapps" class="section">
+    <div class="container">
       <p class="subtitle" set:html={t('webapps.eyebrow')} />
       <h1 set:html={t('webapps.title')} />
       <p set:html={t('webapps.text')} />
@@ -41,40 +42,66 @@ const t = makeT(lang);
       <span class="pillar" set:html={t('webapps.build')} />
     </div>
   </main>
-  <section>
-    <div id="solutions">
+
+  <section class="section">
+    <div class="container" id="solutions">
       <h2 set:html={t('webapps.solutions.title')} />
+      <div class="small-grid">
+        <div class="card">
+          <Icon name="bi:clouds-fill" color="var(--violet)" size={64} />
+          <h3 set:html={t('webapps.solutions.card1.title')} />
+          <p set:html={t('webapps.solutions.card1.text')} />
+        </div>
+        <div class="card">
+          <Icon name="bi:database-fill" color="var(--violet)" size={64} />
+          <h3 set:html={t('webapps.solutions.card2.title')} />
+          <p set:html={t('webapps.solutions.card2.text')} />
+        </div>
+        <div class="card">
+          <Icon name="bi:table" color="var(--violet)" size={64} />
+          <h3 set:html={t('webapps.solutions.card3.title')} />
+          <p set:html={t('webapps.solutions.card3.text')} />
+        </div>
+        <div class="card">
+          <Icon name="fa:users" color="var(--violet)" size={64} />
+          <h3 set:html={t('webapps.solutions.card4.title')} />
+          <p set:html={t('webapps.solutions.card4.text')} />
+        </div>
+      </div>
     </div>
   </section>
+
   <TechStack />
-  <section>
-    <div id="casestudy">
+  <section class="section">
+    <div class="container" id="casestudy">
       <h2 set:html={t('webapps.solutions.title')} />
     </div>
   </section>
   <div id="lab">
-    <div>
-      <p class="subtitle" set:html={t('lab.eyebrow')} />
-      <h1 set:html={t('lab.title')} />
-      <p set:html={t('lab.text')} />
-      <div class="btncont">
-          <a
-            href="#contacts"
-            rel="noopener noreferrer"
-            class="btn violet"
-            set:html={t('hero.cta1')}
-          />
-          <a
-            href="#projects"
-            rel="noopener noreferrer"
-            class="btn2"
-            set:html={t('hero.cta2')}
-          />
-        </div>
-      <span class="pillar" set:html={t('webapps.discover')} />
-    </div>
-    <section id="labstudy">
-      <div id="solutions">
+    <section class="section">
+      <div class="container">
+        <p class="subtitle" set:html={t('lab.eyebrow')} />
+        <h1 set:html={t('lab.title')} />
+        <p set:html={t('lab.text')} />
+        <div class="btncont">
+            <a
+              href="#contacts"
+              rel="noopener noreferrer"
+              class="btn violet"
+              set:html={t('hero.cta1')}
+            />
+            <a
+              href="#projects"
+              rel="noopener noreferrer"
+              class="btn2"
+              set:html={t('hero.cta2')}
+            />
+          </div>
+        <span class="pillar" set:html={t('webapps.discover')} />
+      </div>
+    </section>
+    <section id="labstudy" class="section">
+      <div class="container">
         <h2 set:html={t('webapps.solutions.title')} />
       </div>
     </section>

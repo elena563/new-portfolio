@@ -18,16 +18,18 @@ const t = makeT(lang);
   description={t('policies.meta-description')}
 >
   <Header page="privacy" t={t} lang={lang} />
-  <section class="policies">
-    <div id="privacy-policy">
-      <h2>Privacy Policy</h2>
-      <div set:html={t('privacy.text')} />
-    </div>
-    <hr />
+  <section class="policies section">
+    <div class="container">
+      <div id="privacy-policy">
+        <h2>Privacy Policy</h2>
+        <div set:html={t('privacy.text')} />
+      </div>
+      <hr />
 
-    <div id="cookie-policy">
-      <h2>Cookie Policy</h2>
-      <div set:html={t('cookies.text')} />
+      <div id="cookie-policy">
+        <h2>Cookie Policy</h2>
+        <div set:html={t('cookies.text')} />
+      </div>
     </div>
   </section>
 </Layout>

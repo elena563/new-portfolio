@@ -34,6 +34,11 @@ In this page you can read and see something about what I do, how I work, and mor
   'webapps.build': 'building',
   'webapps.discover': 'discovering<br>comprehending',
   'webapps.solutions.title': 'What I build: web solutions',
+  'webapps.solutions.card1.title': 'SaaS & MVP',
+  'webapps.solutions.card2.title': 'Dashboards & Data Tools',
+  'webapps.solutions.card3.title': 'Management Software',
+  'webapps.solutions.card4.title': 'Portals & Member Areas',
+
   'lab.eyebrow': 'Laboratory',
   'lab.title': 'Everyone is talking about <span>AI</span> ...',
   'lab.text': `I am exploring the world of Artificial Intelligence, experimenting with its applications in web development and digital products. From machine learning to natural language processing, I am discovering how AI can enhance user experiences, automate processes, and create innovative solutions.<br>`,

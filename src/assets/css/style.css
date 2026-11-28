@@ -55,6 +55,10 @@
   --margin-xl: 32px;
   --margin-2xl: 50px;
 
+  --layout-max: 1350px;
+  --layout-gutter: max(2%, 15px);
+  --layout-space: var(--margin-2xl);
+
   --radius-max: 9999px;
   --radius-xl: 30px;
   --radius-lg: 20px;
@@ -399,25 +403,14 @@ iconify-icon {
   color: var(--bg-color);
 }
 
-/* sections */
-section > div, main > div {
-  max-width: 1350px;
-  margin: 0 auto;
+/* layout */
+.section {
+  padding: var(--layout-space) var(--layout-gutter);
 }
-#aboutme,
-#portfolio,
-#techstack,
-.footcont,
-.policies,
-#services,
-.reviews,
-#projects,
-#webapps,
-#lab,
-footer,
-#solutions,
-.why-me {
-  padding: var(--margin-2xl) max(2%, 15px);
+.container {
+  width: 100%;
+  max-width: var(--layout-max);
+  margin-inline: auto;
 }
 #aboutme, #techstack {
   background-color: var(--violet-light);
