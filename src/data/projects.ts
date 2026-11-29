@@ -33,6 +33,7 @@ export interface Project {
   };
   img: ImageMetadata;
   alt: string;
+  slug?: string;
   order?: Partial<Record<ProjectCategory, number>>;
   url?: string;
   readme?: string;
@@ -69,6 +70,7 @@ export const projects: Project[] = [
     },
     img: bannerMamachef,
     alt: 'mamachef web app',
+    slug: 'mamachef',
     order: {
       featured: 1,
       webapp: 2,
@@ -134,6 +136,7 @@ The library consolidates several steps that would normally require separate impl
     },
     img: bannerWordviz,
     alt: 'wordviz python library',
+    slug: 'wordviz',
     readme: 'https://github.com/elena563/wordviz',
     preview: false,
     repo_visibility: true,
@@ -320,6 +323,7 @@ Global analysis allows users to observe the importance of variables in the overa
     },
     img: bannerSpaceadmin,
     alt: 'NOD Space Admin platform',
+    slug: 'spaceadmin',
     order: {
       webapp: 1,
     },
@@ -464,6 +468,7 @@ The work is still in progress, with the goal of preparing the product for sale.`
     },
     img: bannerSpotiType,
     alt: 'spotitype web app',
+    slug: 'spotitype',
     url: 'https://spotitype.vercel.app/',
     readme: 'https://github.com/elena563/spotitype',
     preview: true,
@@ -501,6 +506,7 @@ The work is still in progress, with the goal of preparing the product for sale.`
     },
     img: bannerReviews,
     alt: 'amazon food reviews analysis',
+    slug: 'amazonfood',
     readme: 'https://github.com/elena563/food-reviews-analysis',
     preview: false,
     repo_visibility: true,

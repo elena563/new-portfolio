@@ -1,10 +1,12 @@
 ---
+import { Image } from 'astro:assets';
 import Header from '../../components/Header.astro';
 import Layout from '../../layouts/Layout.astro';
 import Footer from '../../components/Footer.astro';
 import TechStack from '../../components/TechStack.astro';
 import { languages, makeT } from '../../i18n/ui';
 import { Icon } from "astro-icon/components";
+import { projects } from '../../data/projects';
 
 export function getStaticPaths() {
   return languages.map((lang) => ({ params: { lang } }));
@@ -12,6 +14,18 @@ export function getStaticPaths() {
 
 const { lang } = Astro.params;
 const t = makeT(lang);
+const currentLang = lang === 'en' ? 'en' : 'it';
+
+const getProject = (title: string) =>
+  projects.find((p) => p.title.it === title || p.title.en === title)!;
+
+const caseStudies = [getProject('MamaChef'), getProject('NOD Space Admin')];
+
+const labGroups = [
+  { title: 'lab.language.title', text: 'lab.language.text', projects: [getProject('WordViz')] },
+  { title: 'lab.decisions.title', text: 'lab.decisions.text', projects: [getProject('Analisi Recensioni Amazon Food')]},
+  { title: 'lab.software.title', text: 'lab.software.text', projects: [getProject('SpotiType')]},
+] as const;
 ---
 
 <Layout
@@ -27,16 +41,16 @@ const t = makeT(lang);
       <p set:html={t('webapps.text')} />
       <div class="btncont">
           <a
-            href="#contacts"
+            href={`/${lang}#contacts`}
             rel="noopener noreferrer"
-            class="btn violet"
-            set:html={t('hero.cta1')}
+            class="btn orange"
+            set:html={t('webapps.cta1')}
           />
           <a
-            href="#projects"
+            href="#lab"
             rel="noopener noreferrer"
             class="btn2"
-            set:html={t('hero.cta2')}
+            set:html={t('webapps.cta2')}
           />
         </div>
       <span class="pillar" set:html={t('webapps.build')} />
@@ -74,7 +88,28 @@ const t = makeT(lang);
   <TechStack />
   <section class="section">
     <div class="container" id="casestudy">
-      <h2 set:html={t('webapps.solutions.title')} />
+      <h2 set:html={t('webapps.casestudy.title')} />
+      {
+        caseStudies.map((p) => (
+          <div class="case">
+            <div class="case-text">
+              <h3>{p.title[currentLang]}</h3>
+              {p.slug && <p set:html={t(`webapps.${p.slug}.text` as any)} />}
+            </div>
+            <div class="case-img">
+              <Image
+                src={p.img}
+                alt={p.alt}
+                width={900}
+                widths={[640, 960, 1280, 1600]}
+                quality={90}
+                      sizes="(max-width: 900px) 92vw, 500px"
+                loading="lazy"
+              />
+            </div>
+          </div>
+        ))
+      }
     </div>
   </section>
   <div id="lab">
@@ -83,26 +118,38 @@ const t = makeT(lang);
         <p class="subtitle" set:html={t('lab.eyebrow')} />
         <h1 set:html={t('lab.title')} />
         <p set:html={t('lab.text')} />
-        <div class="btncont">
-            <a
-              href="#contacts"
-              rel="noopener noreferrer"
-              class="btn violet"
-              set:html={t('hero.cta1')}
-            />
-            <a
-              href="#projects"
-              rel="noopener noreferrer"
-              class="btn2"
-              set:html={t('hero.cta2')}
-            />
-          </div>
         <span class="pillar" set:html={t('webapps.discover')} />
       </div>
     </section>
     <section id="labstudy" class="section">
       <div class="container">
-        <h2 set:html={t('webapps.solutions.title')} />
+        {
+          labGroups.map((group) => (
+            <>
+              <h2 set:html={t(group.title)} />
+              <p set:html={t(group.text)} />
+              {group.projects.map((p) => (
+                <div class="case">
+                  <div class="case-text">
+                    <h3>{p.title[currentLang]}</h3>
+                    {p.slug && <p set:html={t(`lab.${p.slug}.text` as any)} />}
+                  </div>
+                  <div class="case-img">
+                    <Image
+                      src={p.img}
+                      alt={p.alt}
+                      width={900}
+                      widths={[640, 960, 1280, 1600]}
+                      quality={90}
+                sizes="(max-width: 900px) 92vw, 500px"
+                      loading="lazy"
+                    />
+                  </div>
+                </div>
+              ))}
+            </>
+          ))
+        }
       </div>
     </section>
   </div>

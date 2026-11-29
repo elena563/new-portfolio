@@ -51,6 +51,10 @@
   .getintouch {
     width: 90%;
   }
+  .case {
+    grid-template-columns: 1fr;
+    gap: var(--margin-lg);
+  }
   .grid-container {
     grid-template-columns: repeat(2, 1fr);
   }
@@ -197,6 +201,10 @@
 }
 
 @media (max-width: 600px) {
+  .case {
+    padding: var(--margin-md);
+    gap: var(--margin-md);
+  }
   .numbers {
     padding: 0;
     gap: var(--margin-sm);

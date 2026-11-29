@@ -120,9 +120,13 @@ h2 {
   font-size: 190%;
   margin-bottom: var(--margin-lg);
 }
+#lab h2 {
+  color: var(--bg-color);
+}
 h3 {
   font-size: 130%;
   margin-top: var(--margin-sm);
+  margin-bottom: var(--margin-sm);
 }
 h4 {
   font-size: 120%;
@@ -217,16 +221,52 @@ input {
 #lab .subtitle {
   color: var(--bg-color);
 }
+.case {
+  display: grid;
+  grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+  align-items: center;
+  gap: var(--margin-xl);
+  margin-top: var(--margin-2xl);
+  padding: var(--margin-xl);
+}
+.case-text {
+  min-width: 0;
+}
+.case-img {
+  min-width: 0;
+}
+.case-img img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius-sm);
+}
+.case-text p {
+  margin-top: var(--margin-sm);
+}
+.case + h2 {
+  margin-top: var(--margin-2xl);
+}
 .pillar{
   text-align: right;
   font-family: var(--font-header);
-  font-size: 8rem;
+  font-size: 6rem;
   font-weight: bold;
   display: block;
   width: 100%;
   opacity: 0.1;
   position: absolute;
   right: max(2%, 15px);
+  line-height: 1.2em;
+}
+#labstudy {
+  position: relative;
+  z-index: 1;
+  margin-top: var(--margin-lg);
+}
+.card p{
+  position: relative;
+  z-index: 99;
 }
 #lab .pillar {
   color: var(--bg-color);
@@ -483,7 +523,6 @@ a.disabled:active {
 .orange {
   background-color: var(--accent-orange);
   border: solid var(--accent-orange) 1px;
-  margin-bottom: var(--margin-lg);
 }
 .orange:hover {
   background-color: var(--accent-orange-dark);
@@ -597,6 +636,9 @@ a.disabled:active {
   gap: max(2vw, 10px);
   justify-content: space-between;
   margin: var(--margin-md) 0;
+}
+#solutions .small-grid {
+  gap: 3rem;
 }
 .large-grid {
   display: flex;
