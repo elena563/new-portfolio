@@ -65,8 +65,8 @@ export const projects: Project[] = [
       en: 'Full-stack web application for creating recipes, cooking step by step, and managing your shopping list',
     },
     description_more: {
-      it: 'MamaChef nasce da un progetto universitario di Progetto e Sviluppo del Software, sviluppato inizialmente con due colleghi che mi hanno poi dato la possibilità di portare avanti il progetto in autonomia. Il progetto è stato poi migrato in Django e completato in una prima fase, diventando la consegna finale per il corso CS50 Web.',
-      en: 'MamaChef was born from a university project of Software Design and Development, initially developed with two colleagues who later gave me the opportunity to carry on the project independently. The project was then migrated to Django and completed in a first phase, becoming the final submission for the CS50 Web course.',
+      it: 'MamaChef nasce da un progetto universitario di Progetto e Sviluppo del Software, sviluppato inizialmente con due colleghi, che mi hanno poi dato la possibilità di portare avanti il progetto in autonomia. Il progetto è stato poi migrato in Django e completato in una prima fase, diventando la consegna finale per il corso CS50 Web.',
+      en: 'MamaChef was born from a university project of Software Design and Development, initially developed with two colleagues, who later gave me the opportunity to carry on the project independently. The project was then migrated to Django and completed in a first phase, becoming the final submission for the CS50 Web course.',
     },
     img: bannerMamachef,
     alt: 'mamachef web app',
@@ -90,7 +90,7 @@ Tra le funzionalità nate da questa fase ci sono la ricerca delle ricette per in
         {
           title: 'Validazione Ingredienti con NLP',
           text: `L'inserimento di nuovi ingredienti è uno degli aspetti in cui ho potuto applicare più direttamente le mie conoscenze di data science.<br>
-Ogni ingrediente viene sottoposto a diversi livelli di validazione per verificare che sia coerente con gli ingredienti già presenti nel database. Il sistema è in grado di individuare nomi molto simili, suggerire corrispondenze ed evitare duplicati.<br>
+Ogni ingrediente viene sottoposto a diversi livelli di validazione per verificare che sia coerente con gli ingredienti già presenti nel database. Il sistema è in grado di individuare nomi molto simili e suggerire corrispondenze, così da evitare duplicati.<br>
 Quando l'ingrediente non è già presente, viene inoltre verificato che corrisponda effettivamente a un alimento e viene normalizzato linguisticamente attraverso la lemmatizzazione, così da mantenere uniformi le informazioni nel database.`,
         },
         {
@@ -107,7 +107,7 @@ Features resulting from this phase include recipe search by ingredient, a guided
         {
           title: 'Ingredient Validation with NLP',
           text: `Adding new ingredients is one of the areas where I have been able to apply my data science knowledge most directly.<br>
-Each ingredient undergoes various levels of validation to ensure consistency with the ingredients already in the database. The system can identify very similar names, suggest matches, and prevent duplicates.<br>
+Each ingredient undergoes various levels of validation to ensure consistency with the ingredients already in the database. The system can identify very similar names and suggest matches, so as to avoid duplicates.<br>
 When an ingredient is not already present, the system verifies that it is indeed a food item and normalizes it linguistically through lemmatization to ensure data consistency within the database.`,
         },
         {
@@ -129,10 +129,10 @@ When an ingredient is not already present, the system verifies that it is indeed
       en: 'Python library for word embeddings visualization and analysis, useful in Natural Language Processing',
     },
     description_more: {
-      it: `WordViz nasce per rendere più immediata un'attività comune nell'analisi degli embedding: esplorarne la struttura attraverso similarità, clustering e riduzione della dimensionalità.<br>
-La libreria raccoglie in un'interfaccia semplice diversi passaggi che normalmente richiederebbero implementazioni separate, trasformandoli in visualizzazioni interattive e personalizzabili accessibili attraverso poche righe di codice.`,
-      en: `WordViz is designed to make a common activity in embedding analysis more accessible: exploring their structure through similarity, clustering, and dimensionality reduction.<br>
-The library consolidates several steps that would normally require separate implementations into a simple interface, transforming them into interactive and customizable visualizations accessible through a few lines of code.`,
+      it: `WordViz semplifica l'esplorazione degli embedding, utilizzando similarità, clustering e riduzione della dimensionalità.<br>
+La libreria raccoglie in un'interfaccia semplice diversi passaggi che normalmente richiederebbero implementazioni separate, trasformandoli in visualizzazioni interattive e personalizzabili, accessibili attraverso poche righe di codice.`,
+      en: `WordViz simplifies embedding exploration through similarity, clustering, and dimensionality reduction.<br>
+The library brings several steps that would normally require separate implementations into a simple interface, turning them into interactive, customizable visualizations accessible with a few lines of code.`,
     },
     img: bannerWordviz,
     alt: 'wordviz python library',
@@ -150,7 +150,7 @@ Le visualizzazioni sono configurabili attraverso metriche e parametri dedicati, 
         },
         {
           title: 'Loading Universale',
-          text: `L'oggetto EmbeddingLoader semplifica il caricamento degli embedding, gestendo sia il download sia il caricamento diretto da file e supportando diversi formati.<br>
+          text: `L'oggetto EmbeddingLoader semplifica il caricamento degli embedding, gestendo sia il download sia il caricamento diretto da file, supportando diversi formati.<br>
 Una volta caricati, gli embedding possono essere passati direttamente al Visualizer, senza richiedere ulteriori operazioni di preparazione.`,
         },
         {
@@ -192,8 +192,8 @@ The library also includes tools for customizing the appearance of visualizations
       en: 'NOTONLYDESK',
     },
     description: {
-      it: 'NOTONLYDESK, o NOD, è una startup innovativa che offre una piattaforma flessibile per accedere a una rete di spazi di coworking in tutta Italia e in Europa.',
-      en: 'NOTONLYDESK, or NOD, is an innovative startup that offers a flexible platform to access a network of coworking spaces throughout Italy and Europe.',
+      it: 'NOTONLYDESK, o NOD, è una startup innovativa che offre accesso a una rete di spazi di coworking in tutta Italia e in Europa.',
+      en: 'NOTONLYDESK, or NOD, is an innovative startup that offers access to a network of coworking spaces throughout Italy and Europe.',
     },
     description_more: {
       it: "Collaboro con loro, supportando il CTO durante una fase di crescita e sviluppo del prodotto, occupandomi di attività che spaziano dallo sviluppo full-stack alla SEO tecnica, fino all'analisi dei dati e al machine learning.",
@@ -250,8 +250,8 @@ I also took care of technical decisions, maintenance, and necessary intervention
       en: 'Interactive web application for statistical data analysis, machine learning modeling, and model explainability',
     },
     description_more: {
-      it: "StatPilot nasce con l'obiettivo di offrire un ambiente completamente no-code per svolgere rapidamente piccole attività di data science, senza rinunciare alla possibilità di approfondire i dati e i modelli utilizzati. L'app accompagna l'utente dall'upload di un dataset alla sua analisi, fino all'addestramento e all'interpretazione di modelli di machine learning, attraverso un flusso semplice e leggero.",
-      en: 'StatPilot is designed to offer a completely no-code environment for quickly performing small data science tasks, without sacrificing the opportunity to delve deeper into the data and models used. The app guides the user from uploading a dataset to its analysis, up to the training and interpretation of machine learning models, through a simple and lightweight workflow.',
+      it: "StatPilot nasce con l'obiettivo di offrire un ambiente completamente no-code per svolgere rapidamente piccole attività di data science, senza rinunciare alla possibilità di approfondire i dati e i modelli utilizzati. L'app accompagna l'utente dall'upload di un dataset alla sua analisi, fino all'addestramento e all'interpretazione di modelli di machine learning attraverso un flusso semplice.",
+      en: 'StatPilot is designed to offer a completely no-code environment for quickly performing small data science tasks, without sacrificing the opportunity to delve deeper into the data and models used. The app guides the user from uploading a dataset to its analysis, up to the training and interpretation of machine learning models through a simple flow.',
     },
     img: bannerStatpilot,
     alt: 'statpilot web app',
@@ -272,7 +272,7 @@ I also took care of technical decisions, maintenance, and necessary intervention
         {
           title: 'Machine Learning',
           text: `La sezione Machine Learning permette di scegliere tra tre modelli di classificazione e tre di regressione, selezionare il target e addestrare il modello direttamente dall'interfaccia.<br>
-Oltre alle metriche di valutazione, è possibile utilizzare il modello su nuove osservazioni per ottenere predizioni.`,
+È poi possibile analizzare le metriche di valutazione e utilizzare il modello su nuove osservazioni per ottenere predizioni.`,
         },
         {
           title: 'Explainable AI',
@@ -292,7 +292,7 @@ L'analisi globale permette di osservare l'importanza delle variabili nel comport
         {
           title: 'Machine Learning',
           text: `The Machine Learning section allows users to choose from three classification and three regression models, select the target variable, and train the model directly from the interface.<br>
-In addition to evaluation metrics, the model can be used on new observations to obtain predictions.`,
+It is then possible to analyze the evaluation metrics and use the model on new observations to obtain predictions.`,
         },
         {
           title: 'Explainable AI',
@@ -392,7 +392,7 @@ The work is still in progress, with the goal of preparing the product for sale.`
       it: [
         {
           title: 'Design',
-          text: `In primo luogo è stato effettuato un completo redesign, progettato su Figma, volto a rendere l'estetica del sito più apprezzabile, cercando di mantenerne l'identità visiva, è stato conservato il font principale, sono stati modificati leggermente i colori principali e introdotte nuove pagine e sezioni con nuovi layout. <br>Sono stati utilizzati componenti dalla libreria Shadcn/ui e generate alcune immagini con AI, data l'indisponibilità di immagini altrettanto accurate online.`,
+          text: `In primo luogo è stato effettuato un completo redesign, progettato su Figma, volto a rendere l'estetica del sito più apprezzabile, cercando di mantenerne l'identità visiva. È stato conservato il font principale, sono stati modificati leggermente i colori principali e introdotte nuove pagine e sezioni con nuovi layout. <br>Sono stati utilizzati componenti dalla libreria Shadcn/ui e generate alcune immagini con AI generativa, data l'indisponibilità di immagini altrettanto accurate online.`,
         },
         {
           title: 'Prenotazione',
@@ -400,13 +400,13 @@ The work is still in progress, with the goal of preparing the product for sale.`
         },
         {
           title: 'Pannello Admin',
-          text: `Per dare ulteriore prova del funzionamento del flusso di prenotazione, è stata resa disponibile pubblicamente una piccola ed essenziale dashboard admin, che mostra le prenotazioni effettuate, insieme ad alcune preinserite a scopo visivo. Il pannello è accessibile all'endpoint /admin con credenziali user qualsiasi e password: hotel-admin.`,
+          text: `Per mostrare meglio il flusso di prenotazione, è stata resa disponibile pubblicamente una piccola ed essenziale dashboard admin, che mostra le prenotazioni effettuate, insieme ad alcune preinserite a scopo visivo. Il pannello è accessibile all'endpoint /admin con credenziali user qualsiasi e password: hotel-admin.`,
         },
       ],
       en: [
         {
           title: 'Design',
-          text: `First, a complete redesign was carried out using Figma, aimed at enhancing the site's aesthetic appeal while preserving its existing visual identity. The primary font was retained, the main color palette was slightly adjusted, and new pages and sections with fresh layouts were introduced.<br> Components from the Shadcn/ui library were utilized, and some images were generated using AI, as equally precise imagery was not available online.`,
+          text: `First, a complete redesign was carried out using Figma, aimed at enhancing the site's aesthetic appeal while preserving its existing visual identity. The primary font was retained, the main color palette was slightly adjusted, and new pages and sections with fresh layouts were introduced.<br> Components from the Shadcn/ui library were utilized, and some images were generated using generative AI, as equally precise imagery was not available online.`,
         },
         {
           title: 'Booking',
@@ -414,7 +414,7 @@ The work is still in progress, with the goal of preparing the product for sale.`
         },
         {
           title: 'Admin Panel',
-          text: `To further demonstrate the functionality of the booking flow, a small and essential admin dashboard has been made publicly available, showing the bookings made along with some pre-inserted ones for visual purposes. The panel is accessible at the /admin endpoint with any user credentials and the password: hotel-admin.`,
+          text: `To better show the booking flow, a small and essential admin dashboard has been made publicly available, showing the bookings made along with some pre-inserted ones for visual purposes. The panel is accessible at the /admin endpoint with any user credentials and the password: hotel-admin.`,
         },
       ],
     },
@@ -427,8 +427,8 @@ The work is still in progress, with the goal of preparing the product for sale.`
       en: 'Blacklisted M3dia',
     },
     description: {
-      it: 'Sito web per un fotografo con una forte passione per le supercar e i motori in generale',
-      en: 'Website for a photographer with a strong passion for supercars and motors in general',
+      it: 'Sito web per un fotografo con una forte passione per le supercar e i motori',
+      en: 'Website for a photographer with a strong passion for supercars and motors',
     },
     img: bannerBlacklisted,
     alt: 'sito web blacklisted m3dia',
@@ -445,7 +445,7 @@ The work is still in progress, with the goal of preparing the product for sale.`
       en: 'Antonio Accardi Isteroscopia',
     },
     description: {
-      it: 'Redesign del vecchio sito web di un ginecologo specializzato in Isteroscopia',
+      it: 'Redesign del vecchio sito web di un ginecologo specializzato in Isteroscopia a Palermo',
       en: 'Redesign of the old website for a gynecologist specialized in hysteroscopy in Palermo, Italy',
     },
     img: bannerIsteroscopia,
@@ -463,8 +463,8 @@ The work is still in progress, with the goal of preparing the product for sale.`
       en: 'SpotiType',
     },
     description: {
-      it: 'Web app interattiva che, data una playlist Spotify o una lista di 5 canzoni, ti dirà che tipo di ascoltatore sei',
-      en: 'Interactive web application that, given a Spotify playlist or a list of 5 songs, can tell you what kind of listener you are',
+      it: 'Web app interattiva che, data una playlist musicale o una lista di 5 canzoni, ti dice che tipo di ascoltatore sei',
+      en: 'Interactive web application that tells you what kind of listener you are, given a music playlist or a list of 5 songs',
     },
     img: bannerSpotiType,
     alt: 'spotitype web app',
@@ -483,8 +483,8 @@ The work is still in progress, with the goal of preparing the product for sale.`
       en: 'Professor Navid Nobani',
     },
     description: {
-      it: 'Sito web vetrina per un professore universitario, che lo presenta attraverso i suoi lavori e i corsi tenuti',
-      en: 'Showcase website for a university professor, presenting his work and the courses he teaches',
+      it: 'Sito web vetrina per un professore universitario, che presenta il suo lavoro e i corsi che tiene',
+      en: 'Showcase website for a university professor, introducing his work and the courses he teaches',
     },
     img: bannerNobani,
     alt: 'progetto di sito web Professor Navid Nobani',
@@ -501,8 +501,8 @@ The work is still in progress, with the goal of preparing the product for sale.`
       en: 'Amazon Food Reviews Analysis',
     },
     description: {
-      it: 'Analisi esplorativa dei dati delle recensioni di prodotti Amazon, con analisi del sentiment utilizzando Python e tecniche di NLP',
-      en: 'Exploratory data analysis of Amazon food reviews, with sentiment analysis using Python and NLP techniques',
+      it: 'Analisi esplorativa delle recensioni di prodotti alimentari Amazon, con sentiment analysis in Python e tecniche di NLP.',
+      en: 'Exploratory data analysis of Amazon food reviews, with sentiment analysis in Python and NLP techniques.',
     },
     img: bannerReviews,
     alt: 'amazon food reviews analysis',
@@ -520,8 +520,8 @@ The work is still in progress, with the goal of preparing the product for sale.`
       en: 'Save the Shark',
     },
     description: {
-      it: "Sito web per un'organizzazione no-profit che protegge squali e tutta la vita marina in generale",
-      en: 'Website for a no-profit organisation protecting sharks and all sea life in general',
+      it: "Sito web per un'organizzazione no-profit che protegge gli squali e la vita marina",
+      en: 'Website for a non-profit that protects sharks and marine life',
     },
     img: bannerSavetheshark,
     alt: 'Progetto di sito web Save the Shark',
@@ -539,8 +539,8 @@ The work is still in progress, with the goal of preparing the product for sale.`
       en: 'MarketMint Dashboard Cryptocurrencies',
     },
     description: {
-      it: 'Piattaforma dinamica per tracciare i trend delle criptovalute e insights del mercato in tempo reale',
-      en: 'Dynamic platform for tracking cryptocurrency trends and market insights in real time',
+      it: 'Piattaforma per tracciare i trend delle criptovalute e dati del mercato in tempo reale',
+      en: 'Platform to track cryptocurrency trends and market data in real time',
     },
     img: bannerCrypto,
     alt: 'MarketMint dashboard criptovalute',
@@ -558,8 +558,8 @@ The work is still in progress, with the goal of preparing the product for sale.`
       en: 'Hashtag Generator',
     },
     description: {
-      it: "Interfaccia web intuitiva per generare con l'AI hashtag efficaci e puliti per annunci di prodotti online",
-      en: 'Intuitive web interface to generate with AI effective and clean hashtags for online product listings',
+      it: "Interfaccia web per generare hashtag efficaci e puliti per annunci di prodotti online con LLM.",
+      en: 'Web interface to generate clean, effective hashtags for online product listings with an LLM.',
     },
     img: bannerHashtag,
     alt: 'hashtag generator web app',

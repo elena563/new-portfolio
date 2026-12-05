@@ -1,15 +1,15 @@
 export default {
   'portfolio.meta-description':
-    'Elena Zen Portfolio | Discover a selection of projects including web applications, digital products, and full-stack development created with modern technologies.',
+    'Elena Zen Portfolio | Selected projects in web applications, digital products, and full-stack development.',
   'policies.meta-description':
     'Elena Zen Privacy Policy regarding the processing of personal data, cookies, and user rights under the GDPR.',
 
   'portfolio.title': 'My Portfolio',
-  'portfolio.text': `<p>A selection of projects that showcase my journey as a Full-Stack Developer. From developing modern websites to creating digital applications, each project stems from the goal of transforming an idea into a concrete, functional, and meticulously crafted solution.</p>
-                    <p>Through these jobs, I explore front-end and back-end development, experimenting with modern technologies and an approach focused on product quality, user experience, and the continuous growth of my skills.</p>`,
+  'portfolio.text': `<p>A selection of projects from my experience as a full-stack developer. Some of them are websites, others are web applications, and each one started from an idea or a problem worth solving.</p>
+                    <p>Through these jobs, I explore frontend and backend development, choose the tools that fit and care about the usability of the solution.</p>`,
   'portfolio.final.title':
     'Are you looking for a developer for your next project?',
-  'portfolio.final': `<p>Whether it's a new web application, a modern website, or a technical collaboration, I'm always excited about new challenges.</p>`,
+  'portfolio.final': `<p>If you're planning a new web application, a custom website, or a collaboration, I'd like to hear about it.</p>`,
   'portfolio.cta1': 'Contact me',
   'portfolio.cta2': 'Explore my Solutions',
   'tab.featured': 'Featured',
@@ -17,18 +17,14 @@ export default {
   'tab.webapps': 'Web Apps',
   'tab.data': 'Data & AI',
 
-  //temp
-  'nod.text': `<p style="margin-bottom: 10px;">NOTONLYDESK, or simply NOD, is an innovative startup that provides a flexible platform for accessing a network of coworking spaces across Italy and Europe.<br><br> 
-                      I am currently collaborating with them, supporting the CTO during a key stage of their growth.  My role involves handling both frontend and backend development, creating new pages, contributing to the new admin panel, and implementing additional features.</p>`,
-
   'project.visit': 'Visit',
   'project.discover-more': 'Discover More',
   'project.discover-less': 'Show Less',
 
   'webapps.eyebrow': 'Web Applications',
-  'webapps.title': 'Software built on <span>real</span> needs',
-  'webapps.text': `I build custom web applications and digital tools designed to solve practical problems. From new product ideas to existing systems, I work on software that makes processes simpler, information more accessible and everyday tasks easier to manage.<br>
-Whether developing a new application or contributing to an existing product, I focus on practical solutions, maintainable code and thoughtful technical decisions.
+  'webapps.title': 'Software built on <span>real</span> problems',
+  'webapps.text': `I build custom web applications and digital tools designed to solve practical problems. I work on software for new products and existing systems, with maintainable code and technical decisions I can defend.
+   Some projects start as a rough idea, meant to become something people can use. Others are already in production and need new features without breaking what works.
 <br><br>
 In this page you can read and see something about what I do, how I work, and more below I’ll show what I am experimenting, especially in AI field, because I am getting really passionate of all this.`,
   'webapps.build': 'building',
@@ -37,42 +33,42 @@ In this page you can read and see something about what I do, how I work, and mor
   'webapps.discover': 'discovering<br>comprehending',
   'webapps.solutions.title': 'What I build: web solutions',
   'webapps.solutions.card1.title': 'SaaS & MVP',
-  'webapps.solutions.card1.text': 'From the idea to a working product. Applications designed to validate ideas, launch services and grow over time.',
+  'webapps.solutions.card1.text': 'Applications that take an idea to a working product, build to grow over time.',
   'webapps.solutions.card2.title': 'Dashboards & Data Tools',
-  'webapps.solutions.card2.text': 'Turn complex data into useful insights. Tools to explore, monitor and understand information.',
+  'webapps.solutions.card2.text': 'Dashboards and tools to explore your data and monitor what\'s happening.',
   'webapps.solutions.card3.title': 'Management Software',
-  'webapps.solutions.card3.text': 'Simplify everyday operations. Custom software to manage workflows, information and internal processes.',
+  'webapps.solutions.card3.text': 'Custom software for daily operations and the internal processes behind them.',
   'webapps.solutions.card4.title': 'Portals & Member Areas',
-  'webapps.solutions.card4.text': 'Give users a dedicated space to access services, manage their information and interact with your business.',
+  'webapps.solutions.card4.text': 'Portals and admin areas where users or employees reach your services and manage their own data.',
   'webapps.casestudy.title': 'Case Studies',
-  'webapps.mamachef.text': `MamaChef is the first project I have developed starting from a real need, rather than a technical or scientific interest. Initially, it was supposed to be a simple CRUD application, but it has evolved into something much more interesting: an opportunity to learn how to think about a product, understand which problems to solve, and prioritize the experience of those who use it, before even considering the beauty of the technical solution.<br><br>
-During the development process, I had the chance to engage with more technical aspects, such as the practical use of NLP, managing multilingualism at the application and database level, and deployment.<br> The next steps involve reviewing the interface and integrating AI features that can respond to concrete needs of the product.`,
-  'webapps.spaceadmin.text': `NOD Space Admin is the first sufficiently complex software product I have worked on in a professional context. Many features were born and evolved through small interventions over time; the CRM and contracts part, on the other hand, came in the form of a more structured briefing.<br><br>
-Starting from an annotated design on Figma, I designed and implemented the application logic, also taking care of the less immediate cases and the interactions between the different functionalities. It was an important experience to learn how to think about a product used daily by real people, anticipate possible unexpected behaviors, and develop greater attention to preventing bugs in production.`,
+  'webapps.mamachef.text': `MamaChef is the first project I have developed starting from a real need, rather than a technical interest. Initially, it was supposed to be a simple CRUD application, and became an opportunity to learn how to think about a product, understand which problems to solve, and prioritize the experience of those who use it, before considering the beauty of the technical solution.<br><br>
+Along the way, I worked on the practical use of NLP, managing multilingualism at the application and database level, and deployment.<br> The next steps involve reviewing the interface and adding generative AI features that solve real problems in the product.`,
+  'webapps.spaceadmin.text': `NOD Space Admin is the first complex software product I have worked on in a professional context. Many features grew through small changes over time; the CRM and contracts part, on the other hand, arrived as a more structured briefing.<br><br>
+Starting from an annotated Figma design, I implemented the application logic, handling the edge cases and the interactions between features. It taught me to think about a product people use every day, and to catch edge cases before they reach production.`,
 
   'lab.eyebrow': 'Laboratory',
   'lab.title': 'Everyone is talking about <span>AI</span>...',
   'lab.text': `My passion for data was born before the explosion of generative AI, when I started studying advanced statistics mainly out of curiosity and interest in analyzing phenomena.<br>
-Over time I realized that what really fascinates me is the ability to investigate reality, identify patterns and relationships, trying to understand what lies behind what we observe. And above all, discovering how this knowledge can become useful for making decisions and solving real problems.<br>
-Today I am exploring different directions where data, language and software meet. Here I collect some of the areas that attract my interest the most and the projects through which I try to deepen them, experiment and, of course, have fun.`,
+Over time I realized that what really keeps me interested is the ability to identify patterns and relationships, understand which factors sit behind them, and how much they explain. I like turning that knowledge into decisions and into solutions for real problems.<br>
+Today I explore where data, language and software meet. This section collects the areas I care about the most and the projects I use to dig into them, experiment and, of course, have fun.`,
   'lab.language.title': 'Language',
-  'lab.language.text': `One of the things I find most fascinating is the ability to understand language beyond individual words. How can we recognize that two terms express similar concepts, even when they are written in completely different ways?<br>
-With embeddings, words and texts can be represented through vectors that capture their semantic relationships. This opens up interesting possibilities for research, information organization and language understanding, all the way to the technologies behind LLMs.`,
-  'lab.wordviz.text': `WordViz was born as an undergraduate thesis project, from a proposal by the professor who first introduced me to word embeddings. The goal was to create a tool to explore embeddings, analyze semantic similarities, and identify patterns within a vocabulary.<br><br>
-The project was initially designed to work with static embeddings, but I later extended it to support contextual embeddings as well. Unlike the former, the latter do not have fixed vector representations: they must be generated based on the context in which a word appears. For this reason, I also introduced the option to handle their encoding directly within the tool.<br>
-The next steps include a review of the architecture, the release of a first stable version, more comprehensive documentation, and new visualization methods.`,
-  'lab.amazonfood.text': `Review analysis has always intrigued me because it allows us to observe user behaviors and preferences through what they write. I approached the project with a business question in mind: which products are most appreciated and, more importantly, why?<br><br>
-The first part of the work focused on analyzing reviews and using machine learning models to study their sentiment. However, the score assigned to a product only tells part of the story: I would like to delve deeper into which aspects influence users' judgments and whether it is possible to automatically recognize them in the texts.<br>
-The goal is also to understand how much this information can be used to interpret new reviews and transform the analysis into a tool capable of evaluating products according to different dimensions, going beyond a simple average score.`,
-  'lab.spotitype.text': `Spotitype was born from a rather simple curiosity: is it possible to divide musical tastes into distinct groups? And, once identified, can we use them to classify a listener?<br><br>
-The first answer was positive. Using K-Means and some acoustic features of the tracks, I was able to identify musically coherent groups without resorting to latent representations of tastes. The second question turned out to be decidedly more complex: a person's tastes rarely belong to a single group and often combine characteristics of multiple clusters, making classification less clear-cut.<br>
-It is precisely this ambiguity that I would like to explore further: investigating other clustering and classification methods and understanding what it really means to belong to multiple groups simultaneously, without reducing everything to a simple average of characteristics.`,
+  'lab.language.text': `What interests me about NLP is understanding language beyond single words. Two terms can express similar concepts, even when they are written differently.<br>
+Embeddings represent texts as vectors that capture their semantic relationships. That is what drew me to language research and to the technology behind LLMs.`,
+  'lab.wordviz.text': `WordViz was born as an undergraduate thesis project, from a proposal by the professor who first introduced me to word embeddings. The goal was to create a tool to explore embeddings, and to see which words sit close in meaning across a vocabulary.<br><br>
+The project was from some years ago, so initially designed to work with static embeddings. I later extended it to support contextual embeddings, as they are the most used nowadays. Static embeddings give each word a fixed vector. Contextual embeddings generate it from the surrounding sentence, so one word can carry different meanings. For this reason, I also introduced the option to handle their encoding directly within the tool.<br>
+The next steps include an architecture review, a first stable release, a complete documentation, and new visualizations.`,
+  'lab.amazonfood.text': `Review analysis interests me because it allows to observe user behaviors and preferences through what they write. I started the project from a business question: which products are most appreciated, and why?<br><br>
+The first part of the work was about analyzing reviews and using machine learning models to study sentiment. However, a product's score hides the reasons behind it. I would like to know which aspects of the experience influence users' ratings and find a way to recognize them in the texts.<br>
+The goal is also to use this information to interpret new reviews and turn the analysis into a tool that evaluates products on more than a simple average score.`,
+  'lab.spotitype.text': `Spotitype started from a simple question: can we divide musical tastes into distinct groups? And once we have them, can we use them to classify a listener?<br><br>
+The first part worked. Using K-Means and some acoustic features of the tracks, I found musically coherent groups without using latent representations of tastes. The second question was harder: a person's taste rarely belong to one group, and often combines traits of multiple clusters.<br>
+This ambiguity is what I want to explore: other clustering and classification methods, and how to represent and handle the belonging to several groups at once, without reducing them to a simple average.`,
   'lab.decisions.title': 'Decision-making',
-  'lab.decisions.text': `Identifying a pattern is just the beginning: what interests me is understanding what might have caused it. What factors are associated with a particular phenomenon? What relationships can we observe, and how much can they help us explain the emergence of that phenomenon?<br>
-This is where statistics and machine learning become truly useful tools because they allow us to extract information from data and transform it into knowledge. This becomes even more important in a business context, as it helps us make informed decisions rather than intuitive ones.`,
+  'lab.decisions.text': `Spotting a pattern is the start. I want to understand what might have caused it: which factors are associated with a phenomenon and how much they explain it.<br>
+This is where statistics and machine learning help because they pull information out of data and make it usable. In a business context, that changes how we make decisions, moving them from intuition to evidence.`,
   'lab.software.title': 'Software',
-  'lab.software.text': `One of the things that excites me most about data science and machine learning is being able to turn these technologies into something that can actually be used.<br>
-  I am interested in going beyond the isolated model or experiment: building applications that integrate models, data and services, making them accessible through concrete tools. This is the point where my curiosity for these fields meets my passion for software development, and where I want to continue exploring the field of AI Engineering.`,
+  'lab.software.text': `What excites me about data science and machine learning is turning them into something people can use.<br>
+  I want to build the application around the model and connect it to data and services, to give people a tool they can work with. That is where my curiosity for these fields meets my love for software development, which brings me to start working in AI Engineering.`,
 
   'privacy.text': `<p>This website collects data through Google Analytics to analyze usage and improve user experience. The data collected is anonymous and does not personally identify users.</p>
 		<p>No other personal information is collected through this site.</p>
