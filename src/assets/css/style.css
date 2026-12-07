@@ -157,6 +157,8 @@ select {
 header {
   background-color: var(--secondary-color);
   color: var(--bg-color);
+  position: relative;
+  z-index: 2;
 }
 header a {
   color: var(--bg-color);
