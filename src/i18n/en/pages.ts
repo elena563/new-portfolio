@@ -3,6 +3,9 @@ export default {
     'Elena Zen Portfolio | Selected projects in web applications, digital products, and full-stack development.',
   'policies.meta-description':
     'Elena Zen Privacy Policy regarding the processing of personal data, cookies, and user rights under the GDPR.',
+  'webapps.meta-title': 'Web Apps and AI | Elena Zen · Full-Stack Web Developer',
+  'webapps.meta-description':
+    'Elena Zen Web Apps and AI | Custom web applications, dashboards, and digital tools built on real problems.',
 
   'portfolio.title': 'My Portfolio',
   'portfolio.text': `<p>A selection of projects from my experience as a full-stack developer. Some of them are websites, others are web applications, and each one started from an idea or a problem worth solving.</p>
@@ -40,6 +43,7 @@ In this page you can read and see something about what I do, how I work, and mor
   'webapps.solutions.card3.text': 'Custom software for daily operations and the internal processes behind them.',
   'webapps.solutions.card4.title': 'Portals & Member Areas',
   'webapps.solutions.card4.text': 'Portals and admin areas where users or employees reach your services and manage their own data.',
+  'webapps.stack': 'My tech stack',
   'webapps.casestudy.title': 'Case Studies',
   'webapps.mamachef.text': `MamaChef is the first project I have developed starting from a real need, rather than a technical interest. Initially, it was supposed to be a simple CRUD application, and became an opportunity to learn how to think about a product, understand which problems to solve, and prioritize the experience of those who use it, before considering the beauty of the technical solution.<br><br>
 Along the way, I worked on the practical use of NLP, managing multilingualism at the application and database level, and deployment.<br> The next steps involve reviewing the interface and adding generative AI features that solve real problems in the product.`,
@@ -70,6 +74,10 @@ This is where statistics and machine learning help because they pull information
   'lab.software.title': 'Software',
   'lab.software.text': `What excites me about data science and machine learning is turning them into something people can use.<br>
   I want to build the application around the model and connect it to data and services, to give people a tool they can work with. That is where my curiosity for these fields meets my love for software development, which brings me to start working in AI Engineering.`,
+  'lab.final.title': 'And... what comes <span>next</span>?',
+  'lab.final': `I hope I gave you an idea of what I can do and how I can help you. If you have a project in mind or want to collaborate, don't hesitate to contact me.`,
+  'lab.cta1': 'Contact me to collaborate',
+  'lab.cta2': 'See more projects',
 
   'privacy.text': `<p>This website collects data through Google Analytics to analyze usage and improve user experience. The data collected is anonymous and does not personally identify users.</p>
 		<p>No other personal information is collected through this site.</p>

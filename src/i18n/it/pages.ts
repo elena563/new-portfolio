@@ -3,6 +3,9 @@ export default {
     'Portfolio di Elena Zen | Progetti selezionati tra applicazioni web, prodotti digitali e sviluppo full-stack.',
   'policies.meta-description':
     'Informativa sulla privacy di Elena Zen relativa al trattamento dei dati personali, ai cookie e ai diritti degli utenti ai sensi del GDPR.',
+  'webapps.meta-title': 'Web App e IA | Elena Zen · Full-Stack Web Developer',
+  'webapps.meta-description':
+    'Web App e IA di Elena Zen | Applicazioni web personalizzate, dashboard e strumenti digitali costruiti su problemi reali.',
 
   'portfolio.title': 'Il mio Portfolio',
   'portfolio.text': `<p>Una selezione di progetti dalla mia esperienza come sviluppatrice full-stack. Alcuni sono siti web, altri applicazioni web, e ognuno è nato da un'idea o da un problema da risolvere.</p>
@@ -40,6 +43,7 @@ In questa pagina puoi leggere e vedere qualcosa su ciò che faccio, come lavoro 
   'webapps.solutions.card3.text': 'Software personalizzato per le operazioni quotidiane e i processi interni che ci sono dietro.',
   'webapps.solutions.card4.title': 'Portali & Aree Riservate',
   'webapps.solutions.card4.text': 'Portali e aree riservate dove gli utenti o dipendenti accedono ai tuoi servizi e gestiscono i loro dati.',
+  'webapps.stack': 'Il mio tech stack',
   'webapps.casestudy.title': 'Case Study',
   'webapps.mamachef.text': `MamaChef è il primo progetto che ho sviluppato partendo da una necessità reale, più che da un interesse tecnico. Inizialmente doveva essere una semplice applicazione CRUD, ma è diventato un'opportunità per imparare a ragionare su un prodotto, capire quali problemi risolvere e dare priorità all'esperienza utente, prima di considerare la bellezza della soluzione tecnica.<br><br>
 Lungo lo sviluppo, ho lavorato sull'utilizzo pratico dell'NLP, sulla gestione del multilingua a livello applicativo e di database, e sul deployment.<br> I prossimi passi prevedono una revisione dell'interfaccia e l'aggiunta di funzionalità di IA generativa che risolvano problemi reali del prodotto.`,
@@ -47,7 +51,7 @@ Lungo lo sviluppo, ho lavorato sull'utilizzo pratico dell'NLP, sulla gestione de
 Partendo da un design annotato su Figma, ho implementato le logiche applicative, occupandomi dei casi limite e delle interazioni tra le diverse funzionalità. Mi ha insegnato a ragionare su un prodotto usato ogni giorno dagli utenti e a intercettare i problemi prima che arrivino in produzione.`,
 
   'lab.eyebrow': 'Laboratorio',
-  'lab.title': 'Tutti stanno parlando di <span>IA</span>...',
+  'lab.title': 'Tutti parlano di <span>IA</span>...',
   'lab.text': `La mia passione per i dati è nata prima dell'esplosione dell'IA generativa, quando ho iniziato a studiare statistica avanzata soprattutto per curiosità e interesse nell'analisi dei fenomeni.<br>
 Col tempo ho capito che ciò che mi interessa davvero è la capacità di individuare pattern e relazioni, capire quali fattori ci sono dietro di essi e quanto li spiegano. Mi piace trasformare quella conoscenza in decisioni e in soluzioni per problemi reali.<br>
 Oggi cerco il punto in cui dati, linguaggio e software si incontrano. Questa sezione raccoglie le aree che mi interessano di più e i progetti che utilizzo per approfondirle, sperimentare e, ovviamente, divertirmi.`,
@@ -70,6 +74,10 @@ Questa è l'ambiguità che voglio esplorare: provare altri metodi di clustering 
   'lab.software.title': 'Software',
   'lab.software.text': `Ciò che mi entusiasma della data science e del machine learning è trasformarli in qualcosa che le persone possano usare.<br>
 Voglio costruire un'applicazione intorno al modello e collegarlo a dati e servizi, per dare agli utenti uno strumento con cui poter lavorare. È qui che la mia curiosità per questi campi incontra la mia passione per lo sviluppo software, portandomi a iniziare a lavorare nell'AI Engineering.`,
+  'lab.final.title': 'E... cosa viene <span>dopo</span>?',
+  'lab.final': `Spero di aver dato un'idea di ciò che posso fare e di come possa aiutarti. Se hai un progetto in mente o vuoi collaborare, non esitare a contattarmi.`,
+  'lab.cta1': 'Contattami per collaborare',
+  'lab.cta2': 'Vedi più progetti',
 
   'privacy.text': `<p>Questo sito raccoglie dati tramite Google Analytics per analizzare l'utilizzo e migliorare l'esperienza utente. I dati raccolti sono anonimi e non identificano personalmente gli utenti.</p>
 		<p>Non raccogliamo altre informazioni personali attraverso il sito.</p>

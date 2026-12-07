@@ -29,11 +29,13 @@ const TECH: Tech[] = [
   { name: "Git", icon: "simple-icons:git", color: "#F05032", size: "md" },
   { name: "Docker", icon: "simple-icons:docker", color: "#2496ED", size: "md" },
 ];
+
+const { t } = Astro.props;
 ---
 
 <section id="techstack" class="section">
   <div class="container">
-    <h2>My tech stack</h2>
+    <h2>{t('webapps.stack')}</h2>
     <div class="tech">
       <div id="tech-stack" class="tech-stack">
         {

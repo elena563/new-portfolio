@@ -30,8 +30,8 @@ const labGroups = [
 
 <Layout
   lang={lang}
-  title="Portfolio | Elena Zen · Full-Stack Web Developer"
-  description={t('portfolio.meta-description')}
+  title={t('webapps.meta-title')}
+  description={t('webapps.meta-description')}
 >
   <Header page="webapps" t={t} lang={lang} />
   <main id="webapps" class="section">
@@ -85,7 +85,8 @@ const labGroups = [
     </div>
   </section>
 
-  <TechStack />
+  <TechStack t={t} />
+
   <section class="section">
     <div class="container" id="casestudy">
       <h2 set:html={t('webapps.casestudy.title')} />
@@ -154,6 +155,22 @@ const labGroups = [
             </>
           ))
         }
+      </div>
+      <div class="final center">
+        <h3 set:html={t('lab.final.title')} />
+        <p set:html={t('lab.final')} />
+        <div class="btncont">
+          <a
+            class="btn violet"
+            href={`/${lang}#contacts`}
+            set:html={t('lab.cta1')}
+          />
+          <a
+            class="btn2"
+            href={`/${lang}/portfolio`}
+            set:html={t('lab.cta2')}
+          />
+        </div>
       </div>
     </section>
   </div>

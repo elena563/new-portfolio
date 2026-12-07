@@ -212,7 +212,7 @@ input {
 #webapps h1 span {
   color: var(--primary-color);
 }
-#lab h1 span {
+#lab h1 span, #lab .final span {
   color: var(--bg-color);
 }
 #lab{
@@ -883,12 +883,13 @@ a.disabled:active {
   text-align: center;
   margin-top: var(--margin-xs);
 }
-.portfolio-final {
+.final {
   flex-direction: column;
   margin-top: var(--margin-2xl);
 }
-.portfolio-final h3 {
+.final h3 {
   margin-bottom: var(--margin-md);
+  font-size: 1.75rem;
 }
 
 /* responsivity classes, menu */
