@@ -502,6 +502,19 @@ iconify-icon {
   justify-content: center;
   gap: var(--margin-xs);
 }
+.warning {
+  background-color: var(--orange-light);
+  color: var(--fg-color);
+  padding: var(--margin-md);
+  border-radius: var(--radius-md);
+  border: solid 3px var(--accent-orange);
+  display: flex;
+  align-items: center;
+  gap: var(--margin-sm);
+  width: fit-content;
+  margin-top: var(--margin-lg);
+  opacity: 0.8;
+}
 a.disabled,
 a.disabled:hover {
   cursor: not-allowed;
@@ -633,6 +646,14 @@ a.disabled:active {
   display: grid;
   width: 100%;
   grid-template-columns: repeat(2, 1fr);
+  gap: max(2vw, 10px);
+  justify-content: space-between;
+  margin: var(--margin-md) 0;
+}
+.tiny-grid {
+  display: grid;
+  width: 100%;
+  grid-template-columns: repeat(4, 1fr);
   gap: max(2vw, 10px);
   justify-content: space-between;
   margin: var(--margin-md) 0;

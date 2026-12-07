@@ -51,6 +51,7 @@ Partendo da un design annotato su Figma, ho implementato le logiche applicative,
   'lab.text': `La mia passione per i dati è nata prima dell'esplosione dell'IA generativa, quando ho iniziato a studiare statistica avanzata soprattutto per curiosità e interesse nell'analisi dei fenomeni.<br>
 Col tempo ho capito che ciò che mi interessa davvero è la capacità di individuare pattern e relazioni, capire quali fattori ci sono dietro di essi e quanto li spiegano. Mi piace trasformare quella conoscenza in decisioni e in soluzioni per problemi reali.<br>
 Oggi cerco il punto in cui dati, linguaggio e software si incontrano. Questa sezione raccoglie le aree che mi interessano di più e i progetti che utilizzo per approfondirle, sperimentare e, ovviamente, divertirmi.`,
+  'lab.warning': 'Attenzione: il contenuto di questa sezione potrebbe cambiare più di frequente, sono previste evoluzioni per questi progetti.',
   'lab.language.title': 'Linguaggio',
   'lab.language.text': `Ciò che mi interessa dell'NLP è comprendere il linguaggio al di là delle singole parole. Due termini possono esprimere concetti simili, anche se sono scritti in modo diverso.<br>
 Gli embeddings rappresentano i testi come vettori che ne catturano le relazioni semantiche. È questo che mi ha avvicinata alla ricerca sul linguaggio e alle tecnologie alla base degli LLM.`,

@@ -25,6 +25,7 @@ export default {
   'about.ai': 'Intelligenza Artificiale',
   'about.areas':
     'Software, dati e IA sono le aree su cui mi sto concentrando.',
+  'about.cta': 'Scopri come',
 
   'why-me.title': 'Cosa mi distingue',
   'why-me.1.title': 'Nel Cantiere delle Idee',
@@ -59,6 +60,17 @@ export default {
   'case-studies.cta': 'Scopri di più',
 
   'reviews.title': 'Dicono di me',
+
+  'community.title': 'Non dimenticare di costruire... la community',
+  'community.1.title': 'Volontariato in<br> Women in Tech Italy',
+  'community.1.text': `Contribuisco alla community <a class="anchor" href="https://with.women-in-tech.org/womenintech-hub-home-page" target="_blank" rel="noopener noreferrer">Women in Tech Italy</a> aiutando a organizzare eventi nel capitolo di Milano per riunire le donne e farle condividere le loro esperienze.`,
+  'community.2.title': 'Responsabile progetti per<br> BMLA',
+  'community.2.text': `Partecipo e aiuto <a class="anchor" href="https://bicoccamla.com/" target="_blank" rel="noopener noreferrer">BMLA (Bicocca Machine Learning Association)</a> a coordinare progetti ed eventi per gli studenti di Bicocca.`,
+  'community.3.title': 'Networking, Meetup e Conferenze',
+  'community.3.text':
+    'Partecipo spesso a meetup della community, tech e non tech, e faccio volontariato alle conferenze per ampliare la mia rete e imparare da altri professionisti.',
+  'community.4.title': 'Ospite del podcast E-commerce Superheroes',
+  'community.4.text': `Sono stata gentilmente invitata da Sante in un <a class="anchor" href="https://open.spotify.com/episode/4Ob4AtQmyUsBp0nA54yVam?si=lJeC_dS3SQqeH2YfI4loew" target="_blank" rel="noopener noreferrer">episodio del podcast</a> per approfondire un po' come la SEO è tecnicamente influenzata dall'IA e come tutto è cambiato.`,
 
   'contact.title': 'Mettiamoci in contatto',
   'contact.text': `<p>Se hai un progetto, una collaborazione in mente o anche solo una domanda, contattami. Mi farebbe piacere sentirti.</p>`,

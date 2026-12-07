@@ -25,6 +25,7 @@ export default {
   'about.ai': 'Artificial Intelligence',
   'about.areas':
     'Software, data, and AI are the areas I\'m focusing on.',
+  'about.cta': 'See how',
 
   'why-me.title': 'What sets me apart',
   'why-me.1.title': 'In the Idea Factory',
@@ -58,6 +59,17 @@ export default {
   'case-studies.cta': 'Discover more',
 
   'reviews.title': 'What they say about me',
+
+  'community.title': 'Never forget to build... the community',
+  'community.1.title': 'Volunteering in<br> Women in Tech Italy',
+  'community.1.text': `I contribute to the <a class="anchor" href="https://with.women-in-tech.org/womenintech-hub-home-page" target="_blank" rel="noopener noreferrer">Women in Tech Italy</a> community by helping organize events in the Milan chapter to bring together women and let them share their experiences.`,
+  'community.2.title': 'Head of projects for<br> BMLA',
+  'community.2.text': `I participate and help the <a class="anchor" href="https://bicoccamla.com/" target="_blank" rel="noopener noreferrer">BMLA (Bicocca Machine Learning Association)</a> to coordinate projects and events for Bicocca students.`,
+  'community.3.title': 'Networking, Meetups and Conferences',
+  'community.3.text':
+    'I often take part in community meetups, tech and non-tech, and volunteer at conferences to grow my network and learn from other professionals.',
+  'community.4.title': 'Guest on the E-commerce Superheroes Podcast',
+  'community.4.text': `I was gently invited by Sante in a <a class="anchor" href="https://open.spotify.com/episode/4Ob4AtQmyUsBp0nA54yVam?si=lJeC_dS3SQqeH2YfI4loew" target="_blank" rel="noopener noreferrer">podcast episode</a> to dive a little deep on how SEO is technically influenced by AI, and how everything changed.`,
 
   'contact.title': 'Get in touch',
   'contact.text': `<p>If you have a project, a collaboration in mind, or just a question, get in touch. I'd like to hear from you.</p>`,

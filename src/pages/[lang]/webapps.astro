@@ -119,6 +119,10 @@ const labGroups = [
         <h1 set:html={t('lab.title')} />
         <p set:html={t('lab.text')} />
         <span class="pillar" set:html={t('webapps.discover')} />
+        <div class="warning">
+          <Icon name="bi:exclamation-triangle-fill" color="var(--accent-orange)" size={32} />
+          <p set:html={t('lab.warning')} />
+        </div>
       </div>
     </section>
     <section id="labstudy" class="section">

@@ -1,0 +1,54 @@
+---
+import { Image } from 'astro:assets';
+import womenInTech from '../assets/immagini/women-in-tech.webp';
+import meetupsConferences from '../assets/immagini/meetup-conferences.webp';
+import bmla from '../assets/immagini/bmla.webp';
+import podcast from '../assets/immagini/podcast.webp';
+
+const { t } = Astro.props;
+---
+
+<section id="community" class="section">
+  <div class="container">
+    <h2 set:html={t('community.title')} />
+    <div class="tiny-grid">
+        <div class="card">
+            <Image src={womenInTech} alt="Women in Tech" />
+            <h3 set:html={t('community.1.title')} />
+            <p set:html={t('community.1.text')} />
+        </div>
+        <div class="card">
+            <Image src={bmla} alt="BMLA" />
+            <h3 set:html={t('community.2.title')} />
+            <p set:html={t('community.2.text')} />
+        </div>
+        <div class="card">
+            <Image src={meetupsConferences} alt="Meetups and Conferences" />
+            <h3 set:html={t('community.3.title')} />
+            <p set:html={t('community.3.text')} />
+        </div>
+        <div class="card">
+            <Image src={podcast} alt="Podcast" />
+            <h3 set:html={t('community.4.title')} />
+            <p set:html={t('community.4.text')} />
+        </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .card img {
+    width: 100%;
+    aspect-ratio: 3 / 2;
+    height: auto;
+    object-fit: cover;
+    border-radius: var(--radius-xs);
+    display: block;
+  }
+  #community{
+    background-color: var(--primary-color);
+  }
+  #community h2{
+    color: var(--bg-color);
+  }
+</style>

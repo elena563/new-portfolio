@@ -51,6 +51,7 @@ Starting from an annotated Figma design, I implemented the application logic, ha
   'lab.text': `My passion for data was born before the explosion of generative AI, when I started studying advanced statistics mainly out of curiosity and interest in analyzing phenomena.<br>
 Over time I realized that what really keeps me interested is the ability to identify patterns and relationships, understand which factors sit behind them, and how much they explain. I like turning that knowledge into decisions and into solutions for real problems.<br>
 Today I explore where data, language and software meet. This section collects the areas I care about the most and the projects I use to dig into them, experiment and, of course, have fun.`,
+  'lab.warning': 'Warning: the content of this section may change more frequently, as these projects are expected to evolve.',
   'lab.language.title': 'Language',
   'lab.language.text': `What interests me about NLP is understanding language beyond single words. Two terms can express similar concepts, even when they are written differently.<br>
 Embeddings represent texts as vectors that capture their semantic relationships. That is what drew me to language research and to the technology behind LLMs.`,

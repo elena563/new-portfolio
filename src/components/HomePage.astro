@@ -5,6 +5,7 @@ import Layout from '../layouts/Layout.astro';
 import Footer from './Footer.astro';
 import ProjectCardLarge from './ProjectCardLarge.astro';
 import ContactForm from './ContactForm.astro';
+import CommunitySection from './CommunitySection.astro';
 import { projects as projectsData } from '../data/projects';
 import { languages, makeT } from '../i18n/ui';
 import BuildProductIcon from '../assets/immagini/build-product.svg';
@@ -145,7 +146,13 @@ const reviews = [
             set:html={t('about.ai')}
           />
         </div>
-        <p set:html={t('about.areas')} />
+        <p set:html={t('about.areas')} /><br>
+        <a
+          href={`/${lang}/webapps`}
+          rel="noopener noreferrer"
+          class="btn orange"
+          set:html={t('about.cta')}
+        />
       </div>
 
       <Image src={elenaWeb} alt="Elena web developer in formal clothing" />
@@ -368,6 +375,8 @@ const reviews = [
     </div>
   </div>
 </section>
+
+<CommunitySection t={t} />
 
 <div id="contacts" class="section">
   <div class="container">

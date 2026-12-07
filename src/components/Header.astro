@@ -7,6 +7,8 @@ const changeLang = lang === 'en' ? 'it' : 'en';
 const href =
   page === 'portfolio'
     ? `/${changeLang}/portfolio`
+    : page === 'webapps'
+    ? `/${changeLang}/webapps`
     : page === 'privacy'
       ? `/${changeLang}/privacy`
       : `/${changeLang}`;
